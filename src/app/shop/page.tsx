@@ -1,0 +1,150 @@
+"use client";
+
+import React, { Suspense, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { Search, SlidersHorizontal } from "lucide-react";
+import { allCategories, products } from "@/data/store";
+import { ProductCard } from "@/components/ProductCard";
+import { Reveal } from "@/components/Reveal";
+
+function ShopContent() {
+  const searchParams = useSearchParams();
+  const initialCategory = searchParams.get("category") ?? "all";
+
+  const [query, setQuery] = useState("");
+  const [selectedCategory, setSelectedCategory] = useState(initialCategory);
+  const [sortBy, setSortBy] = useState<"default" | "price-asc" | "price-desc" | "name">(
+    "default"
+  );
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    let list = products.filter((p) => {
+      const matchCat =
+        selectedCategory === "all" || p.categorySlug === selectedCategory;
+      const matchQuery =
+        !q ||
+        p.title.toLowerCase().includes(q) ||
+        p.category.toLowerCase().includes(q);
+      return matchCat && matchQuery;
+    });
+
+    if (sortBy === "price-asc") {
+      list = [...list].sort((a, b) => a.price - b.price);
+    } else if (sortBy === "price-desc") {
+      list = [...list].sort((a, b) => b.price - a.price);
+    } else if (sortBy === "name") {
+      list = [...list].sort((a, b) => a.title.localeCompare(b.title));
+    }
+    return list;
+  }, [query, selectedCategory, sortBy]);
+
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <Reveal immediate>
+        <div className="mb-10 text-center">
+          <h1 className="font-heading text-3xl font-extrabold text-[#112D32] sm:text-4xl">
+            The Shop
+          </h1>
+          <p className="mx-auto mt-2 max-w-2xl text-sm text-[#6E6658] sm:text-base">
+            Explore our complete catalog of {products.length} curated tech
+            accessories and everyday essentials.
+          </p>
+        </div>
+      </Reveal>
+
+      {/* Filter & Search Bar */}
+      <div className="mb-8 flex flex-col gap-4 rounded-2xl border border-[#88BDBC]/40 bg-white p-4 shadow-xs lg:flex-row lg:items-center lg:justify-between">
+        <div className="relative flex-1">
+          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6E6658]" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Search cables, screen protectors, watches..."
+            className="w-full rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] py-2.5 pl-10 pr-4 text-sm text-[#112D32] placeholder-[#6E6658] outline-none transition focus:border-[#254E58]"
+          />
+        </div>
+
+        <div className="flex flex-wrap items-center gap-3">
+          <div className="flex items-center gap-2">
+            <SlidersHorizontal className="h-4 w-4 text-[#254E58]" />
+            <select
+              value={selectedCategory}
+              onChange={(e) => setSelectedCategory(e.target.value)}
+              aria-label="Filter by category"
+              className="rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-2 text-sm font-medium text-[#112D32] outline-none focus:border-[#254E58]"
+            >
+              <option value="all">All Categories ({products.length})</option>
+              {allCategories.map((c) => (
+                <option key={c.slug} value={c.slug}>
+                  {c.name} ({c.count})
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <select
+            value={sortBy}
+            onChange={(e) =>
+              setSortBy(
+                e.target.value as "default" | "price-asc" | "price-desc" | "name"
+              )
+            }
+            aria-label="Sort products"
+            className="rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-2 text-sm font-medium text-[#112D32] outline-none focus:border-[#254E58]"
+          >
+            <option value="default">Featured Order</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      {/* Results Count */}
+      <p className="mb-5 text-xs font-medium text-[#6E6658]">
+        Showing {filtered.length} of {products.length} products
+      </p>
+
+      {/* Product Grid */}
+      {filtered.length === 0 ? (
+        <div className="rounded-2xl border border-[#88BDBC]/35 bg-white p-12 text-center">
+          <p className="font-heading text-lg font-semibold text-[#112D32]">
+            No matching products found
+          </p>
+          <button
+            type="button"
+            onClick={() => {
+              setQuery("");
+              setSelectedCategory("all");
+            }}
+            className="mt-4 rounded-full bg-[#254E58] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#112D32]"
+          >
+            Reset Filters
+          </button>
+        </div>
+      ) : (
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {filtered.map((product) => (
+            <ProductCard key={product.id} product={product} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default function ShopPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-[#6E6658]">
+          Loading catalog...
+        </div>
+      }
+    >
+      <ShopContent />
+    </Suspense>
+  );
+}

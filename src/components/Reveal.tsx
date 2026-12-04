@@ -42,15 +42,15 @@ const variantClasses: Record<
   },
   "clip-up": {
     hidden: "opacity-0 translate-y-6 [clip-path:inset(0_0_100%_0)]",
-    visible: "opacity-100 translate-y-0 [clip-path:inset(0_0_0%_0)]",
+    visible: "opacity-100 translate-y-0 [clip-path:inset(-16px_-16px_-16px_-16px)]",
   },
   "clip-left": {
     hidden: "opacity-0 -translate-x-8 [clip-path:inset(0_100%_0_0)]",
-    visible: "opacity-100 translate-x-0 [clip-path:inset(0_0%_0_0)]",
+    visible: "opacity-100 translate-x-0 [clip-path:inset(-16px_-16px_-16px_-16px)]",
   },
   "clip-right": {
     hidden: "opacity-0 translate-x-8 [clip-path:inset(0_0_0_100%)]",
-    visible: "opacity-100 translate-x-0 [clip-path:inset(0_0_0_0%)]",
+    visible: "opacity-100 translate-x-0 [clip-path:inset(-16px_-16px_-16px_-16px)]",
   },
   "slide-left": {
     hidden: "opacity-0 -translate-x-14 scale-[0.97]",

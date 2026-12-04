@@ -23,7 +23,7 @@ export default function ContactPage() {
 
       <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
         <Reveal variant="flip-up" delayMs={0} className="h-full">
-          <div className="flex h-full flex-col items-center rounded-2xl border border-[#88BDBC]/40 bg-white p-7 text-center shadow-xs">
+          <div className="flex h-full flex-col items-center rounded-2xl border border-[#88BDBC]/40 bg-white p-6 text-center shadow-xs lg:p-7">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EBF4F4] text-[#254E58]">
               <MapPin className="h-6 w-6" />
             </div>
@@ -37,7 +37,7 @@ export default function ContactPage() {
         </Reveal>
 
         <Reveal variant="flip-up" delayMs={90} className="h-full">
-          <div className="flex h-full flex-col items-center rounded-2xl border border-[#88BDBC]/40 bg-white p-7 text-center shadow-xs">
+          <div className="flex h-full flex-col items-center rounded-2xl border border-[#88BDBC]/40 bg-white p-6 text-center shadow-xs lg:p-7">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EBF4F4] text-[#254E58]">
               <Mail className="h-6 w-6" />
             </div>
@@ -46,7 +46,7 @@ export default function ContactPage() {
             </h2>
             <a
               href="mailto:contact@brandoraecommercellc.com"
-              className="mt-2 text-sm font-medium text-[#254E58] hover:underline"
+              className="mt-2 max-w-full break-all text-sm font-medium text-[#254E58] hover:underline"
             >
               contact@brandoraecommercellc.com
             </a>
@@ -54,7 +54,7 @@ export default function ContactPage() {
         </Reveal>
 
         <Reveal variant="flip-up" delayMs={180} className="h-full">
-          <div className="flex h-full flex-col items-center rounded-2xl border border-[#88BDBC]/40 bg-white p-7 text-center shadow-xs">
+          <div className="flex h-full flex-col items-center rounded-2xl border border-[#88BDBC]/40 bg-white p-6 text-center shadow-xs lg:p-7">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EBF4F4] text-[#254E58]">
               <Clock className="h-6 w-6" />
             </div>
@@ -99,13 +99,13 @@ export default function ContactPage() {
                   required
                   type="text"
                   placeholder="Name"
-                  className="w-full rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] placeholder-[#6E6658] outline-none focus:border-[#254E58]"
+                  className="w-full min-w-0 rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] placeholder-[#6E6658] outline-none focus:border-[#254E58]"
                 />
                 <input
                   required
                   type="email"
                   placeholder="E-mail"
-                  className="w-full rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] placeholder-[#6E6658] outline-none focus:border-[#254E58]"
+                  className="w-full min-w-0 rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] placeholder-[#6E6658] outline-none focus:border-[#254E58]"
                 />
               </div>
               <textarea

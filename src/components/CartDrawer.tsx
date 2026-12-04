@@ -84,7 +84,7 @@ export function CartDrawer() {
                       className="h-full w-full object-contain"
                     />
                   </Link>
-                  <div className="flex flex-1 flex-col justify-between">
+                  <div className="flex min-w-0 flex-1 flex-col justify-between">
                     <div className="flex items-start justify-between gap-2">
                       <Link
                         href={`/product/${product.slug}`}

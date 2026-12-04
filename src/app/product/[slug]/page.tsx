@@ -39,11 +39,11 @@ export default async function ProductDetailPage({
 
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
         {/* Product Image */}
-        <div className="flex aspect-square items-center justify-center overflow-hidden rounded-3xl border border-[#88BDBC]/40 bg-white p-8 shadow-xs">
+        <div className="flex aspect-square items-center justify-center overflow-hidden rounded-3xl border border-[#88BDBC]/40 bg-white p-5 shadow-xs sm:aspect-[4/3] sm:p-8 lg:aspect-square">
           <img
             src={product.image}
             alt={product.title}
-            className="max-h-[420px] w-full object-contain"
+            className="max-h-[300px] w-full object-contain sm:max-h-[400px]"
           />
         </div>
 
@@ -102,7 +102,7 @@ export default async function ProductDetailPage({
               Related Products
             </h2>
           </Reveal>
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-3.5 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
             {related.map((p, idx) => (
               <Reveal key={p.id} variant="pop" delayMs={(idx % 4) * 80} className="h-full">
                 <ProductCard product={p} />

@@ -139,16 +139,19 @@ export function Footer() {
         </Reveal>
 
         <Reveal variant="rise" delayMs={225} rootMargin="0px 0px -16px 0px">
-          <div>
+          <div className="min-w-0">
             <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-white">
               Contact
             </h4>
             <p className="mt-4 text-sm text-[#D7EBEB]/90">
               BrandoraEcommerceLLC · United States
             </p>
-            <p className="mt-2 text-sm text-[#88BDBC]">
+            <a
+              href="mailto:contact@brandoraecommercellc.com"
+              className="mt-2 inline-block break-all text-sm text-[#88BDBC] transition hover:text-white"
+            >
               contact@brandoraecommercellc.com
-            </p>
+            </a>
             <p className="mt-2 text-xs text-[#D7EBEB]/75">
               Mon – Fri, 9:00 AM – 6:00 PM EST
             </p>

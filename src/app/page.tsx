@@ -22,7 +22,8 @@ export default function HomePage() {
             alt="Brandora Ecommerce Smart Essentials"
             className="animate-hero-zoom pointer-events-none absolute inset-0 hidden h-full w-full object-cover object-right opacity-95 lg:block"
           />
-          <div className="relative z-10 max-w-xl px-6 py-14 sm:px-12 sm:py-20 lg:py-24">
+          <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-[#F4F9F9]/95 via-[#EBF4F4]/75 to-transparent lg:block" />
+          <div className="relative z-10 max-w-xl px-5 py-12 sm:px-12 sm:py-20 lg:py-24">
             <span
               style={{ animationDelay: "40ms" }}
               className="animate-hero-rise inline-block rounded-full bg-[#88BDBC]/30 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-[#112D32]"
@@ -45,18 +46,18 @@ export default function HomePage() {
             </p>
             <div
               style={{ animationDelay: "280ms" }}
-              className="animate-hero-rise mt-7 flex flex-wrap items-center gap-3"
+              className="animate-hero-rise mt-7 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center"
             >
               <Link
                 href="/shop"
-                className="inline-flex items-center gap-2 rounded-full bg-[#254E58] px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all hover:-translate-y-0.5 hover:bg-[#112D32] hover:text-[#88BDBC]"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#254E58] px-7 py-3.5 text-sm font-semibold text-white shadow-md transition-all hover:-translate-y-0.5 hover:bg-[#112D32] hover:text-[#88BDBC]"
               >
                 <ShoppingBag className="h-4 w-4" />
                 <span>Explore Essentials</span>
               </Link>
               <Link
                 href="/about"
-                className="inline-flex items-center gap-1.5 rounded-full border border-[#254E58]/30 bg-white/80 px-6 py-3.5 text-sm font-semibold text-[#112D32] backdrop-blur-xs transition hover:border-[#254E58] hover:bg-white"
+                className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#254E58]/30 bg-white/80 px-6 py-3.5 text-sm font-semibold text-[#112D32] backdrop-blur-xs transition hover:border-[#254E58] hover:bg-white"
               >
                 <span>Our Story</span>
                 <ArrowRight className="h-4 w-4" />
@@ -67,8 +68,8 @@ export default function HomePage() {
       </Reveal>
 
       {/* 2. Shop by Category */}
-      <section id="categories" className="mt-16 scroll-mt-24">
-        <div className="mb-8 flex items-end justify-between">
+      <section id="categories" className="mt-14 scroll-mt-24 sm:mt-16">
+        <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <Reveal variant="clip-up" durationMs={750}>
               <h2 className="font-heading text-2xl font-bold text-[#112D32] sm:text-3xl">
@@ -85,7 +86,7 @@ export default function HomePage() {
           <Reveal variant="slide-right" delayMs={120}>
             <Link
               href="/shop"
-              className="hidden items-center gap-1 text-sm font-semibold text-[#254E58] hover:text-[#112D32] sm:inline-flex"
+              className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-sm font-semibold text-[#254E58] hover:text-[#112D32]"
             >
               <span>View All</span>
               <ArrowRight className="h-4 w-4" />
@@ -93,7 +94,7 @@ export default function HomePage() {
           </Reveal>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3.5 sm:gap-5 lg:grid-cols-4">
           {featuredCategories.map((cat, idx) => (
             <Reveal
               key={cat.slug}
@@ -113,11 +114,11 @@ export default function HomePage() {
                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>
-                <div className="flex flex-1 flex-col items-center justify-center px-4 py-5 text-center">
-                  <h3 className="font-heading text-base font-bold text-[#112D32]">
+                <div className="flex flex-1 flex-col items-center justify-center px-3 py-3.5 text-center sm:px-4 sm:py-5">
+                  <h3 className="font-heading text-sm font-bold text-[#112D32] sm:text-base">
                     {cat.name}
                   </h3>
-                  <span className="mt-1.5 inline-flex items-center gap-1 text-xs font-semibold text-[#254E58] group-hover:text-[#112D32]">
+                  <span className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-[#254E58] group-hover:text-[#112D32] sm:mt-1.5">
                     <span>View More</span>
                     <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                   </span>
@@ -129,29 +130,30 @@ export default function HomePage() {
       </section>
 
       {/* 3. Split Promo Banners */}
-      <section className="mt-16 grid grid-cols-1 gap-6 lg:grid-cols-2">
-        <Reveal variant="clip-left" durationMs={850} delayMs={0}>
-          <div className="relative flex min-h-[250px] items-center overflow-hidden rounded-2xl border border-[#88BDBC]/40 bg-[#EBF4F4] p-7 sm:p-9">
+      <section className="mt-14 grid grid-cols-1 gap-6 sm:mt-16 lg:grid-cols-2">
+        <Reveal variant="clip-left" durationMs={850} delayMs={0} className="h-full">
+          <div className="relative flex h-full min-h-[220px] items-center overflow-hidden rounded-2xl border border-[#88BDBC]/40 bg-[#EBF4F4] p-6 sm:min-h-[260px] sm:p-9">
             <img
               src="/images/brand/banner1.webp"
               alt="Tempered Glass Privacy Protection"
               className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right"
             />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#EBF4F4]/95 via-[#EBF4F4]/80 to-transparent sm:via-[#EBF4F4]/55" />
             <Reveal
               variant="rise"
               delayMs={200}
               durationMs={650}
-              className="relative z-10 max-w-[56%]"
+              className="relative z-10 max-w-[78%] sm:max-w-[60%]"
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-[#254E58]">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#254E58] sm:text-xs">
                 Edge-to-Edge Privacy
               </span>
-              <h3 className="mt-2 font-heading text-xl font-bold leading-snug text-[#112D32] sm:text-2xl">
+              <h3 className="mt-1.5 font-heading text-lg font-bold leading-snug text-[#112D32] sm:mt-2 sm:text-2xl">
                 Tempered Glass Privacy Screen Protection
               </h3>
               <Link
                 href="/shop?category=screen-protectors"
-                className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-[#254E58] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#112D32] hover:text-[#88BDBC]"
+                className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-[#254E58] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#112D32] hover:text-[#88BDBC] sm:mt-5"
               >
                 <span>Shop Protectors</span>
                 <ArrowRight className="h-3.5 w-3.5" />
@@ -160,28 +162,29 @@ export default function HomePage() {
           </div>
         </Reveal>
 
-        <Reveal variant="clip-right" durationMs={850} delayMs={110}>
-          <div className="relative flex min-h-[250px] items-center overflow-hidden rounded-2xl border border-[#88BDBC]/40 bg-[#EAF4F4] p-7 sm:p-9">
+        <Reveal variant="clip-right" durationMs={850} delayMs={110} className="h-full">
+          <div className="relative flex h-full min-h-[220px] items-center overflow-hidden rounded-2xl border border-[#88BDBC]/40 bg-[#EAF4F4] p-6 sm:min-h-[260px] sm:p-9">
             <img
               src="/images/brand/banner2.webp"
               alt="High Speed Data Transmission"
               className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right"
             />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#EAF4F4]/95 via-[#EAF4F4]/80 to-transparent sm:via-[#EAF4F4]/55" />
             <Reveal
               variant="rise"
               delayMs={310}
               durationMs={650}
-              className="relative z-10 max-w-[56%]"
+              className="relative z-10 max-w-[78%] sm:max-w-[60%]"
             >
-              <span className="text-xs font-bold uppercase tracking-wider text-[#254E58]">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#254E58] sm:text-xs">
                 Ultra-Fast 480 Mbps Sync &amp; Charge
               </span>
-              <h3 className="mt-2 font-heading text-xl font-bold leading-snug text-[#112D32] sm:text-2xl">
+              <h3 className="mt-1.5 font-heading text-lg font-bold leading-snug text-[#112D32] sm:mt-2 sm:text-2xl">
                 High Speed Data Transmission Cables
               </h3>
               <Link
                 href="/shop?category=usb-cables"
-                className="mt-5 inline-flex items-center gap-1.5 rounded-full bg-[#254E58] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#112D32] hover:text-[#88BDBC]"
+                className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-[#254E58] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#112D32] hover:text-[#88BDBC] sm:mt-5"
               >
                 <span>Shop Now!</span>
                 <ArrowRight className="h-3.5 w-3.5" />
@@ -192,8 +195,8 @@ export default function HomePage() {
       </section>
 
       {/* 4. Featured Essentials Grid */}
-      <section className="mt-20">
-        <div className="mb-8 flex items-end justify-between">
+      <section className="mt-16 sm:mt-20">
+        <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <Reveal variant="blur-up" durationMs={750}>
               <h2 className="font-heading text-2xl font-bold text-[#112D32] sm:text-3xl">
@@ -210,7 +213,7 @@ export default function HomePage() {
           <Reveal variant="slide-right" delayMs={120}>
             <Link
               href="/shop"
-              className="inline-flex items-center gap-1 text-sm font-semibold text-[#254E58] hover:text-[#112D32]"
+              className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap text-sm font-semibold text-[#254E58] hover:text-[#112D32]"
             >
               <span>Browse All {products.length} Items</span>
               <ArrowRight className="h-4 w-4" />
@@ -218,7 +221,7 @@ export default function HomePage() {
           </Reveal>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3.5 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
           {featuredProducts.map((product, idx) => (
             <Reveal
               key={product.id}
@@ -234,8 +237,8 @@ export default function HomePage() {
       </section>
 
       {/* 5. Customer Reviews */}
-      <Reveal variant="zoom-in" durationMs={750} className="mt-20">
-        <section className="rounded-3xl border border-[#88BDBC]/35 bg-[#F2F8F8] px-6 py-12 sm:px-10">
+      <Reveal variant="zoom-in" durationMs={750} className="mt-16 sm:mt-20">
+        <section className="rounded-3xl border border-[#88BDBC]/35 bg-[#F2F8F8] px-5 py-10 sm:px-10 sm:py-12">
           <Reveal variant="blur-up" delayMs={100}>
             <div className="mx-auto max-w-2xl text-center">
               <span className="inline-block rounded-full bg-[#88BDBC]/30 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#112D32]">

@@ -68,12 +68,12 @@ export default function CheckoutPage() {
               <input
                 required
                 placeholder="First Name"
-                className="rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
+                className="w-full min-w-0 rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
               />
               <input
                 required
                 placeholder="Last Name"
-                className="rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
+                className="w-full min-w-0 rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
               />
             </div>
             <input
@@ -91,17 +91,17 @@ export default function CheckoutPage() {
               <input
                 required
                 placeholder="City"
-                className="rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
+                className="w-full min-w-0 rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
               />
               <input
                 required
                 placeholder="State"
-                className="rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
+                className="w-full min-w-0 rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
               />
               <input
                 required
                 placeholder="ZIP Code"
-                className="rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
+                className="w-full min-w-0 rounded-xl border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-3 text-sm text-[#112D32] outline-none focus:border-[#254E58]"
               />
             </div>
 

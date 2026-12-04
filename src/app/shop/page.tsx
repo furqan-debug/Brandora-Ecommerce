@@ -66,14 +66,14 @@ function ShopContent() {
           />
         </div>
 
-        <div className="flex flex-wrap items-center gap-3">
-          <div className="flex items-center gap-2">
-            <SlidersHorizontal className="h-4 w-4 text-[#254E58]" />
+        <div className="grid grid-cols-1 gap-3 sm:flex sm:flex-wrap sm:items-center">
+          <div className="flex min-w-0 items-center gap-2">
+            <SlidersHorizontal className="h-4 w-4 shrink-0 text-[#254E58]" />
             <select
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
               aria-label="Filter by category"
-              className="rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-2 text-sm font-medium text-[#112D32] outline-none focus:border-[#254E58]"
+              className="w-full min-w-0 rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-2 text-sm font-medium text-[#112D32] outline-none focus:border-[#254E58] sm:w-auto"
             >
               <option value="all">All Categories ({products.length})</option>
               {allCategories.map((c) => (
@@ -92,7 +92,7 @@ function ShopContent() {
               )
             }
             aria-label="Sort products"
-            className="rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-2 text-sm font-medium text-[#112D32] outline-none focus:border-[#254E58]"
+            className="w-full min-w-0 rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-2 text-sm font-medium text-[#112D32] outline-none focus:border-[#254E58] sm:w-auto"
           >
             <option value="default">Featured Order</option>
             <option value="price-asc">Price: Low to High</option>
@@ -125,7 +125,7 @@ function ShopContent() {
           </button>
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3.5 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
           {filtered.map((product, idx) => (
             <Reveal
               key={product.id}

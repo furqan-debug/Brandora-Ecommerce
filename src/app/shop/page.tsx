@@ -126,8 +126,17 @@ function ShopContent() {
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {filtered.map((product) => (
-            <ProductCard key={product.id} product={product} />
+          {filtered.map((product, idx) => (
+            <Reveal
+              key={product.id}
+              variant="pop"
+              delayMs={(idx % 4) * 55}
+              durationMs={620}
+              rootMargin="0px 0px -20px 0px"
+              className="h-full"
+            >
+              <ProductCard product={product} />
+            </Reveal>
           ))}
         </div>
       )}

@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { Headphones, RotateCcw, ShieldCheck, Truck } from "lucide-react";
+import { Reveal } from "@/components/Reveal";
 
 const trustItems = [
   {
@@ -27,24 +28,33 @@ const trustItems = [
 
 export function Footer() {
   return (
-    <footer className="mt-auto border-t-4 border-[#254E58] bg-[#112D32] text-[#D7EBEB]">
+    <footer className="mt-auto overflow-x-clip border-t-4 border-[#254E58] bg-[#112D32] text-[#D7EBEB]">
       {/* Trust Bar */}
       <div className="border-b border-[#254E58]/70">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 py-8 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
-          {trustItems.map((item) => {
+          {trustItems.map((item, idx) => {
             const Icon = item.icon;
             return (
-              <div key={item.title} className="flex items-start gap-3.5">
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#254E58]/70 text-[#88BDBC]">
-                  <Icon className="h-5 w-5" />
+              <Reveal
+                key={item.title}
+                variant="pop"
+                delayMs={idx * 80}
+                rootMargin="0px 0px -16px 0px"
+              >
+                <div className="flex items-start gap-3.5">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#254E58]/70 text-[#88BDBC]">
+                    <Icon className="h-5 w-5" />
+                  </div>
+                  <div>
+                    <h3 className="font-heading text-sm font-semibold text-white">
+                      {item.title}
+                    </h3>
+                    <p className="mt-0.5 text-xs text-[#88BDBC]">
+                      {item.subtitle}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h3 className="font-heading text-sm font-semibold text-white">
-                    {item.title}
-                  </h3>
-                  <p className="mt-0.5 text-xs text-[#88BDBC]">{item.subtitle}</p>
-                </div>
-              </div>
+              </Reveal>
             );
           })}
         </div>
@@ -52,90 +62,98 @@ export function Footer() {
 
       {/* Main Footer Columns */}
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
-        <div>
-          <span className="font-heading text-lg font-bold text-white">
-            Brandora Ecommerce
-          </span>
-          <p className="mt-3 text-sm leading-relaxed text-[#D7EBEB]/85">
-            Curated tech &amp; everyday essentials engineered for reliability,
-            backed by tracked shipping and responsive customer care.
-          </p>
-        </div>
+        <Reveal variant="rise" delayMs={0} rootMargin="0px 0px -16px 0px">
+          <div>
+            <span className="font-heading text-lg font-bold text-white">
+              Brandora Ecommerce
+            </span>
+            <p className="mt-3 text-sm leading-relaxed text-[#D7EBEB]/85">
+              Curated tech &amp; everyday essentials engineered for reliability,
+              backed by tracked shipping and responsive customer care.
+            </p>
+          </div>
+        </Reveal>
 
-        <div>
-          <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-white">
-            Shop
-          </h4>
-          <ul className="mt-4 space-y-2.5 text-sm">
-            <li>
-              <Link href="/shop" className="text-[#88BDBC] transition hover:text-white">
-                All Products
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/shop?category=iphone-cables"
-                className="text-[#88BDBC] transition hover:text-white"
-              >
-                iPhone Cables
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/shop?category=screen-protectors"
-                className="text-[#88BDBC] transition hover:text-white"
-              >
-                Screen Protectors
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/shop?category=usb-cables"
-                className="text-[#88BDBC] transition hover:text-white"
-              >
-                USB Cables
-              </Link>
-            </li>
-          </ul>
-        </div>
+        <Reveal variant="rise" delayMs={75} rootMargin="0px 0px -16px 0px">
+          <div>
+            <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-white">
+              Shop
+            </h4>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              <li>
+                <Link href="/shop" className="text-[#88BDBC] transition hover:text-white">
+                  All Products
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/shop?category=iphone-cables"
+                  className="text-[#88BDBC] transition hover:text-white"
+                >
+                  iPhone Cables
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/shop?category=screen-protectors"
+                  className="text-[#88BDBC] transition hover:text-white"
+                >
+                  Screen Protectors
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/shop?category=usb-cables"
+                  className="text-[#88BDBC] transition hover:text-white"
+                >
+                  USB Cables
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </Reveal>
 
-        <div>
-          <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-white">
-            Support
-          </h4>
-          <ul className="mt-4 space-y-2.5 text-sm">
-            <li>
-              <Link href="/about" className="text-[#88BDBC] transition hover:text-white">
-                About Us
-              </Link>
-            </li>
-            <li>
-              <Link href="/contact" className="text-[#88BDBC] transition hover:text-white">
-                Contact Us
-              </Link>
-            </li>
-            <li>
-              <Link href="/checkout" className="text-[#88BDBC] transition hover:text-white">
-                Checkout
-              </Link>
-            </li>
-          </ul>
-        </div>
+        <Reveal variant="rise" delayMs={150} rootMargin="0px 0px -16px 0px">
+          <div>
+            <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-white">
+              Support
+            </h4>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              <li>
+                <Link href="/about" className="text-[#88BDBC] transition hover:text-white">
+                  About Us
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact" className="text-[#88BDBC] transition hover:text-white">
+                  Contact Us
+                </Link>
+              </li>
+              <li>
+                <Link href="/checkout" className="text-[#88BDBC] transition hover:text-white">
+                  Checkout
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </Reveal>
 
-        <div>
-          <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-white">
-            Contact
-          </h4>
-          <p className="mt-4 text-sm text-[#D7EBEB]/90">
-            BrandoraEcommerceLLC · United States
-          </p>
-          <p className="mt-2 text-sm text-[#88BDBC]">
-            contact@brandoraecommercellc.com
-          </p>
-          <p className="mt-2 text-xs text-[#D7EBEB]/75">
-            Mon – Fri, 9:00 AM – 6:00 PM EST
-          </p>
-        </div>
+        <Reveal variant="rise" delayMs={225} rootMargin="0px 0px -16px 0px">
+          <div>
+            <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-white">
+              Contact
+            </h4>
+            <p className="mt-4 text-sm text-[#D7EBEB]/90">
+              BrandoraEcommerceLLC · United States
+            </p>
+            <p className="mt-2 text-sm text-[#88BDBC]">
+              contact@brandoraecommercellc.com
+            </p>
+            <p className="mt-2 text-xs text-[#D7EBEB]/75">
+              Mon – Fri, 9:00 AM – 6:00 PM EST
+            </p>
+          </div>
+        </Reveal>
       </div>
 
       {/* Bottom Copyright */}

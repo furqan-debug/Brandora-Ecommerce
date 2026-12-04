@@ -24,7 +24,7 @@ export default function AboutPage() {
       </Reveal>
 
       <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-2">
-        <Reveal delayMs={0}>
+        <Reveal variant="slide-left" delayMs={0} className="h-full">
           <div className="h-full rounded-3xl border border-[#88BDBC]/40 bg-white p-8 shadow-xs">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EBF4F4] text-[#254E58]">
               <Compass className="h-6 w-6" />
@@ -40,7 +40,7 @@ export default function AboutPage() {
           </div>
         </Reveal>
 
-        <Reveal delayMs={90}>
+        <Reveal variant="slide-right" delayMs={100} className="h-full">
           <div className="h-full rounded-3xl border border-[#88BDBC]/40 bg-white p-8 shadow-xs">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EBF4F4] text-[#254E58]">
               <Sparkles className="h-6 w-6" />
@@ -56,7 +56,7 @@ export default function AboutPage() {
         </Reveal>
       </div>
 
-      <Reveal delayMs={120}>
+      <Reveal variant="clip-up" durationMs={800} delayMs={100}>
         <div className="mt-14 grid grid-cols-1 gap-6 rounded-3xl bg-[#112D32] p-8 text-[#D7EBEB] sm:grid-cols-2 sm:p-12">
           <div className="flex items-start gap-4">
             <Award className="mt-1 h-7 w-7 shrink-0 text-[#88BDBC]" />
@@ -85,14 +85,16 @@ export default function AboutPage() {
         </div>
       </Reveal>
 
-      <div className="mt-12 text-center">
-        <Link
-          href="/shop"
-          className="inline-flex items-center rounded-full bg-[#254E58] px-8 py-3.5 text-sm font-semibold text-white shadow-md transition hover:bg-[#112D32] hover:text-[#88BDBC]"
-        >
-          Explore Our Catalog
-        </Link>
-      </div>
+      <Reveal variant="pop" delayMs={120}>
+        <div className="mt-12 text-center">
+          <Link
+            href="/shop"
+            className="inline-flex items-center rounded-full bg-[#254E58] px-8 py-3.5 text-sm font-semibold text-white shadow-md transition hover:bg-[#112D32] hover:text-[#88BDBC]"
+          >
+            Explore Our Catalog
+          </Link>
+        </div>
+      </Reveal>
     </div>
   );
 }

@@ -22,7 +22,7 @@ export default function ContactPage() {
       </Reveal>
 
       <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
-        <Reveal delayMs={0}>
+        <Reveal variant="flip-up" delayMs={0} className="h-full">
           <div className="flex h-full flex-col items-center rounded-2xl border border-[#88BDBC]/40 bg-white p-7 text-center shadow-xs">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EBF4F4] text-[#254E58]">
               <MapPin className="h-6 w-6" />
@@ -36,7 +36,7 @@ export default function ContactPage() {
           </div>
         </Reveal>
 
-        <Reveal delayMs={70}>
+        <Reveal variant="flip-up" delayMs={90} className="h-full">
           <div className="flex h-full flex-col items-center rounded-2xl border border-[#88BDBC]/40 bg-white p-7 text-center shadow-xs">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EBF4F4] text-[#254E58]">
               <Mail className="h-6 w-6" />
@@ -53,7 +53,7 @@ export default function ContactPage() {
           </div>
         </Reveal>
 
-        <Reveal delayMs={140}>
+        <Reveal variant="flip-up" delayMs={180} className="h-full">
           <div className="flex h-full flex-col items-center rounded-2xl border border-[#88BDBC]/40 bg-white p-7 text-center shadow-xs">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EBF4F4] text-[#254E58]">
               <Clock className="h-6 w-6" />
@@ -69,7 +69,7 @@ export default function ContactPage() {
       </div>
 
       {/* Contact Form */}
-      <Reveal delayMs={100}>
+      <Reveal variant="blur-up" delayMs={120}>
         <div className="mx-auto mt-14 max-w-2xl rounded-3xl border border-[#88BDBC]/40 bg-white p-8 shadow-xs sm:p-10">
           <h2 className="font-heading text-2xl font-bold text-[#112D32]">
             Get in Touch with Us

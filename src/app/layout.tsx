@@ -5,6 +5,7 @@ import { CartProvider } from "@/context/CartContext";
 import { Navbar } from "@/components/Navbar";
 import { CartDrawer } from "@/components/CartDrawer";
 import { Footer } from "@/components/Footer";
+import { ScrollProgress } from "@/components/ScrollProgress";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -36,9 +37,10 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} ${jakarta.variable} h-full`}>
       <body className="flex min-h-full flex-col bg-[#FAFDFD] text-[#4F4A41]">
         <CartProvider>
+          <ScrollProgress />
           <Navbar />
           <CartDrawer />
-          <main className="flex-1">{children}</main>
+          <main className="flex-1 overflow-x-clip">{children}</main>
           <Footer />
         </CartProvider>
       </body>

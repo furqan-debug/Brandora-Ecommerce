@@ -5,6 +5,7 @@ import { ArrowLeft, CheckCircle2, ShieldCheck, Star, Truck } from "lucide-react"
 import { getProductBySlug, products } from "@/data/store";
 import { AddToCartPanel } from "@/components/AddToCartPanel";
 import { ProductCard } from "@/components/ProductCard";
+import { Reveal } from "@/components/Reveal";
 
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -96,12 +97,16 @@ export default async function ProductDetailPage({
 
       {related.length > 0 && (
         <section className="mt-20">
-          <h2 className="mb-6 font-heading text-2xl font-bold text-[#112D32]">
-            Related Products
-          </h2>
+          <Reveal variant="clip-up">
+            <h2 className="mb-6 font-heading text-2xl font-bold text-[#112D32]">
+              Related Products
+            </h2>
+          </Reveal>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {related.map((p) => (
-              <ProductCard key={p.id} product={p} />
+            {related.map((p, idx) => (
+              <Reveal key={p.id} variant="pop" delayMs={(idx % 4) * 80} className="h-full">
+                <ProductCard product={p} />
+              </Reveal>
             ))}
           </div>
         </section>

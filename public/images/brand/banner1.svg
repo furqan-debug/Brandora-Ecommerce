@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3F5F8"/>
+      <stop offset="60%" stop-color="#F3F5F8"/>
+      <stop offset="100%" stop-color="#E5E9F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg1)"/>
+  <circle cx="760" cy="270" r="196" fill="#07152F" fill-opacity="0.06"/>
+  <circle cx="760" cy="270" r="144" stroke="#07152F" stroke-opacity="0.14" stroke-width="2" stroke-dasharray="8 8"/>
+
+  <!-- Phone Back Body -->
+  <rect x="646" y="76" width="188" height="352" rx="34" fill="#07152F"/>
+  <rect x="664" y="96" width="152" height="312" rx="22" fill="#202938"/>
+  <rect x="714" y="88" width="52" height="8" rx="4" fill="#202938"/>
+  <rect x="684" y="138" width="84" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.22"/>
+  <rect x="684" y="164" width="54" height="10" rx="5" fill="#C8F500" fill-opacity="0.5"/>
+
+  <!-- Tempered Privacy Glass Overlay -->
+  <rect x="698" y="112" width="188" height="352" rx="34" fill="#07152F" fill-opacity="0.72" stroke="#C8F500" stroke-width="4"/>
+  <path d="M722 128H804L722 250V128Z" fill="#FFFFFF" fill-opacity="0.08"/>
+
+  <!-- Privacy Shield Icon -->
+  <path d="M792 224L838 242V282C838 314 818 340 792 350C766 340 746 314 746 282V242L792 224Z" fill="#C8F500"/>
+  <path d="M772 288L786 302L814 272" stroke="#07152F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -18,23 +18,23 @@
 }
 
 :root {
-  --bg-canvas: #F8FAFC;
+  --bg-canvas: #F3F5F8;
   --bg-surface: #FFFFFF;
-  --bg-subtle: #F1F5F9;
-  --bg-tint: #EEF2FF;
-  --ink-primary: #0F172A;
-  --ink-secondary: #334155;
-  --ink-muted: #64748B;
-  --brand-primary: #4F46E5;
-  --brand-primary-hover: #4338CA;
-  --brand-accent: #06B6D4;
-  --border-subtle: #E2E8F0;
-  --border-accent: #C7D2FE;
+  --bg-subtle: #F3F5F8;
+  --bg-tint: #F3F5F8;
+  --ink-primary: #07152F;
+  --ink-secondary: #202938;
+  --ink-muted: #202938;
+  --brand-primary: #07152F;
+  --brand-primary-hover: #202938;
+  --brand-accent: #C8F500;
+  --border-subtle: #E2E6ED;
+  --border-accent: #07152F;
 }
 
 ::selection {
-  background: rgba(79, 70, 229, 0.18);
-  color: #0F172A;
+  background: #C8F500;
+  color: #07152F;
 }
 
 html {

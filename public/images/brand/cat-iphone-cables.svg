@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F5F8"/>
+  <circle cx="300" cy="300" r="196" fill="#07152F" fill-opacity="0.06"/>
+
+  <!-- Left Plug -->
+  <rect x="206" y="162" width="38" height="58" rx="9" fill="#C8F500"/>
+  <rect x="218" y="176" width="14" height="18" rx="3" fill="#07152F"/>
+  <rect x="190" y="214" width="70" height="148" rx="22" fill="#202938"/>
+
+  <!-- Right Plug -->
+  <rect x="356" y="162" width="38" height="58" rx="9" fill="#C8F500"/>
+  <path d="M366 174V202M375 174V202M384 174V202" stroke="#07152F" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="340" y="214" width="70" height="148" rx="22" fill="#07152F"/>
+
+  <!-- Curved Cable Arc -->
+  <path d="M225 446C225 404 259 384 300 384C341 384 375 404 375 446" stroke="#07152F" stroke-width="22" stroke-linecap="round"/>
+</svg>

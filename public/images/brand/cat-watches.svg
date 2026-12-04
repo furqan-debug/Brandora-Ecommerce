@@ -1,25 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
-  <defs>
-    <linearGradient id="catWatchBg" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#EEF2FF"/>
-    </linearGradient>
-  </defs>
-  <rect width="600" height="600" fill="url(#catWatchBg)"/>
-  <circle cx="300" cy="300" r="196" fill="#E0E7FF"/>
+  <rect width="600" height="600" fill="#F3F5F8"/>
+  <circle cx="300" cy="300" r="196" fill="#07152F" fill-opacity="0.06"/>
 
-  <!-- Top & Bottom Watch Straps -->
-  <rect x="252" y="108" width="96" height="84" rx="18" fill="#4F46E5"/>
-  <rect x="252" y="408" width="96" height="84" rx="18" fill="#4F46E5"/>
+  <!-- Top & Bottom Straps -->
+  <rect x="252" y="108" width="96" height="84" rx="18" fill="#202938"/>
+  <rect x="252" y="408" width="96" height="84" rx="18" fill="#202938"/>
 
   <!-- Watch Body -->
-  <rect x="212" y="168" width="176" height="264" rx="44" fill="#0F172A"/>
-  <rect x="234" y="190" width="132" height="220" rx="30" fill="#1E293B"/>
+  <rect x="212" y="168" width="176" height="264" rx="44" fill="#07152F"/>
+  <rect x="234" y="190" width="132" height="220" rx="30" fill="#202938"/>
 
   <!-- Side Crown -->
-  <rect x="388" y="274" width="16" height="52" rx="8" fill="#4F46E5"/>
+  <rect x="388" y="274" width="16" height="52" rx="8" fill="#C8F500"/>
 
-  <!-- Minimalist Clock Dial -->
-  <circle cx="300" cy="300" r="54" stroke="#06B6D4" stroke-width="10"/>
+  <!-- Minimalist Dial -->
+  <circle cx="300" cy="300" r="54" stroke="#C8F500" stroke-width="10"/>
   <path d="M300 272V300L322 314" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

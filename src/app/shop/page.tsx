@@ -68,10 +68,10 @@ function ShopContent() {
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       <Reveal immediate>
         <div className="mb-10 text-center">
-          <h1 className="font-heading text-3xl font-extrabold text-[#0F172A] sm:text-4xl">
+          <h1 className="font-heading text-3xl font-extrabold text-[#07152F] sm:text-4xl">
             The Shop
           </h1>
-          <p className="mx-auto mt-2 max-w-2xl text-sm text-[#64748B] sm:text-base">
+          <p className="mx-auto mt-2 max-w-2xl text-sm text-[#202938]/75 sm:text-base">
             Explore our complete catalog of {products.length} curated tech
             accessories and everyday essentials.
           </p>
@@ -79,15 +79,15 @@ function ShopContent() {
       </Reveal>
 
       {/* Filter & Search Bar */}
-      <div className="relative z-30 mb-8 flex flex-col gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs lg:flex-row lg:items-center lg:justify-between">
+      <div className="relative z-30 mb-8 flex flex-col gap-3 rounded-2xl border border-[#E2E6ED] bg-white p-4 shadow-xs lg:flex-row lg:items-center lg:justify-between">
         <div className="relative flex-1">
-          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#64748B]" />
+          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#202938]/60" />
           <input
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search cables, screen protectors, watches..."
-            className="w-full rounded-full border border-[#CBD5E1] bg-[#F8FAFC] py-2.5 pl-10 pr-4 text-sm text-[#0F172A] placeholder-[#64748B] outline-none transition focus:border-[#4F46E5] focus:bg-white focus:ring-2 focus:ring-[#4F46E5]/15"
+            className="w-full rounded-full border border-[#D5DBE3] bg-[#F3F5F8] py-2.5 pl-10 pr-4 text-sm text-[#07152F] placeholder-[#202938]/60 outline-none transition focus:border-[#07152F] focus:bg-white focus:ring-2 focus:ring-[#07152F]/10"
           />
         </div>
 
@@ -113,14 +113,14 @@ function ShopContent() {
       </div>
 
       {/* Results Count */}
-      <p className="mb-5 text-xs font-medium text-[#64748B]">
+      <p className="mb-5 text-xs font-medium text-[#202938]/75">
         Showing {filtered.length} of {products.length} products
       </p>
 
       {/* Product Grid */}
       {filtered.length === 0 ? (
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-12 text-center">
-          <p className="font-heading text-lg font-semibold text-[#0F172A]">
+        <div className="rounded-2xl border border-[#E2E6ED] bg-white p-12 text-center">
+          <p className="font-heading text-lg font-semibold text-[#07152F]">
             No matching products found
           </p>
           <button
@@ -129,7 +129,7 @@ function ShopContent() {
               setQuery("");
               setSelectedCategory("all");
             }}
-            className="mt-4 rounded-full bg-[#4F46E5] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#4338CA]"
+            className="mt-4 rounded-full bg-[#07152F] px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-[#C8F500] hover:text-[#07152F]"
           >
             Reset Filters
           </button>
@@ -158,7 +158,7 @@ export default function ShopPage() {
   return (
     <Suspense
       fallback={
-        <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-[#64748B]">
+        <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-[#202938]/75">
           Loading catalog...
         </div>
       }

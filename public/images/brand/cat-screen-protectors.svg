@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F5F8"/>
+  <circle cx="300" cy="300" r="196" fill="#07152F" fill-opacity="0.06"/>
+
+  <!-- Phone Back -->
+  <rect x="196" y="136" width="166" height="314" rx="28" fill="#07152F"/>
+  <rect x="212" y="152" width="134" height="282" rx="18" fill="#202938"/>
+
+  <!-- Tempered Glass Layer -->
+  <rect x="240" y="160" width="168" height="314" rx="28" fill="#07152F" fill-opacity="0.72" stroke="#C8F500" stroke-width="5"/>
+
+  <!-- Shield Badge -->
+  <path d="M324 254L366 270V306C366 335 348 358 324 368C300 358 282 335 282 306V270L324 254Z" fill="#C8F500"/>
+  <path d="M306 312L319 325L344 298" stroke="#07152F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

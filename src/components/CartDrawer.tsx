@@ -23,15 +23,15 @@ export function CartDrawer() {
       {/* Backdrop */}
       <div
         onClick={closeCart}
-        className="fixed inset-0 bg-[#0F172A]/55 backdrop-blur-xs transition-opacity"
+        className="fixed inset-0 bg-[#07152F]/60 backdrop-blur-xs transition-opacity"
       />
 
       {/* Drawer Panel */}
       <aside className="relative z-10 flex h-full w-full max-w-md flex-col bg-white shadow-2xl">
-        <div className="flex items-center justify-between border-b border-[#E2E8F0] px-6 py-5">
+        <div className="flex items-center justify-between border-b border-[#E2E6ED] px-6 py-5">
           <div className="flex items-center gap-2.5">
-            <ShoppingBag className="h-5 w-5 text-[#4F46E5]" />
-            <h2 className="font-heading text-lg font-bold text-[#0F172A]">
+            <ShoppingBag className="h-5 w-5 text-[#07152F]" />
+            <h2 className="font-heading text-lg font-bold text-[#07152F]">
               Your Cart ({itemCount})
             </h2>
           </div>
@@ -39,7 +39,7 @@ export function CartDrawer() {
             type="button"
             onClick={closeCart}
             aria-label="Close cart"
-            className="rounded-full p-2 text-[#334155] transition hover:bg-[#EEF2FF] hover:text-[#4F46E5]"
+            className="rounded-full p-2 text-[#202938] transition hover:bg-[#F3F5F8] hover:text-[#07152F]"
           >
             <X className="h-5 w-5" />
           </button>
@@ -49,19 +49,19 @@ export function CartDrawer() {
         <div className="flex-1 overflow-y-auto px-6 py-5">
           {items.length === 0 ? (
             <div className="flex h-full flex-col items-center justify-center text-center">
-              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#EEF2FF] text-[#4F46E5]">
+              <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[#07152F] text-[#C8F500]">
                 <ShoppingBag className="h-8 w-8" />
               </div>
-              <p className="font-heading text-base font-semibold text-[#0F172A]">
+              <p className="font-heading text-base font-semibold text-[#07152F]">
                 Your cart is empty
               </p>
-              <p className="mt-1 text-sm text-[#64748B]">
+              <p className="mt-1 text-sm text-[#202938]/75">
                 Explore our curated tech &amp; everyday essentials to get started.
               </p>
               <Link
                 href="/shop"
                 onClick={closeCart}
-                className="mt-5 inline-flex items-center rounded-full bg-[#4F46E5] px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-[#4338CA]"
+                className="mt-5 inline-flex items-center rounded-full bg-[#07152F] px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-[#C8F500] hover:text-[#07152F]"
               >
                 Browse Shop
               </Link>
@@ -71,7 +71,7 @@ export function CartDrawer() {
               {items.map(({ product, quantity }) => (
                 <li
                   key={product.id}
-                  className="flex gap-4 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3"
+                  className="flex gap-4 rounded-xl border border-[#E2E6ED] bg-[#F3F5F8] p-3"
                 >
                   <Link
                     href={`/product/${product.slug}`}
@@ -89,7 +89,7 @@ export function CartDrawer() {
                       <Link
                         href={`/product/${product.slug}`}
                         onClick={closeCart}
-                        className="line-clamp-2 text-sm font-semibold text-[#0F172A] hover:text-[#4F46E5]"
+                        className="line-clamp-2 text-sm font-semibold text-[#07152F] hover:text-[#202938]"
                       >
                         {product.title}
                       </Link>
@@ -97,34 +97,34 @@ export function CartDrawer() {
                         type="button"
                         onClick={() => removeFromCart(product.id)}
                         aria-label={`Remove ${product.title}`}
-                        className="text-[#64748B] transition hover:text-red-600"
+                        className="text-[#202938]/60 transition hover:text-red-600"
                       >
                         <Trash2 className="h-4 w-4" />
                       </button>
                     </div>
                     <div className="mt-2 flex items-center justify-between">
-                      <div className="inline-flex items-center rounded-full border border-[#CBD5E1] bg-white">
+                      <div className="inline-flex items-center rounded-full border border-[#D5DBE3] bg-white">
                         <button
                           type="button"
                           onClick={() => updateQuantity(product.id, quantity - 1)}
                           aria-label="Decrease quantity"
-                          className="p-1.5 text-[#0F172A] hover:text-[#4F46E5]"
+                          className="p-1.5 text-[#07152F] hover:text-[#202938]"
                         >
                           <Minus className="h-3.5 w-3.5" />
                         </button>
-                        <span className="px-2.5 text-xs font-semibold tabular-nums text-[#0F172A]">
+                        <span className="px-2.5 text-xs font-semibold tabular-nums text-[#07152F]">
                           {quantity}
                         </span>
                         <button
                           type="button"
                           onClick={() => updateQuantity(product.id, quantity + 1)}
                           aria-label="Increase quantity"
-                          className="p-1.5 text-[#0F172A] hover:text-[#4F46E5]"
+                          className="p-1.5 text-[#07152F] hover:text-[#202938]"
                         >
                           <Plus className="h-3.5 w-3.5" />
                         </button>
                       </div>
-                      <span className="text-sm font-bold tabular-nums text-[#4F46E5]">
+                      <span className="text-sm font-bold tabular-nums text-[#07152F]">
                         ${(product.price * quantity).toFixed(2)}
                       </span>
                     </div>
@@ -137,17 +137,17 @@ export function CartDrawer() {
 
         {/* Footer */}
         {items.length > 0 && (
-          <div className="border-t border-[#E2E8F0] bg-[#F8FAFC] px-6 py-5">
+          <div className="border-t border-[#E2E6ED] bg-[#F3F5F8] px-6 py-5">
             <div className="mb-4 flex items-center justify-between">
-              <span className="text-sm font-medium text-[#334155]">Subtotal</span>
-              <span className="text-lg font-bold tabular-nums text-[#0F172A]">
+              <span className="text-sm font-medium text-[#202938]">Subtotal</span>
+              <span className="text-lg font-bold tabular-nums text-[#07152F]">
                 ${subtotal.toFixed(2)}
               </span>
             </div>
             <Link
               href="/checkout"
               onClick={closeCart}
-              className="flex w-full items-center justify-center rounded-full bg-[#4F46E5] px-6 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-[#4338CA]"
+              className="flex w-full items-center justify-center rounded-full bg-[#C8F500] px-6 py-3 text-sm font-bold text-[#07152F] shadow-md transition hover:bg-[#b8e200]"
             >
               Proceed to Checkout
             </Link>

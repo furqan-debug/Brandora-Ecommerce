@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F5F8"/>
+  <circle cx="300" cy="300" r="196" fill="#07152F" fill-opacity="0.06"/>
+
+  <!-- Cable Loop -->
+  <rect x="180" y="182" width="240" height="208" rx="90" stroke="#07152F" stroke-width="22"/>
+
+  <!-- Left Connector -->
+  <rect x="164" y="206" width="40" height="48" rx="8" fill="#C8F500"/>
+  <rect x="174" y="218" width="7" height="7" rx="1.5" fill="#07152F"/>
+  <rect x="187" y="218" width="7" height="7" rx="1.5" fill="#07152F"/>
+  <rect x="146" y="246" width="76" height="96" rx="20" fill="#202938"/>
+
+  <!-- Right Connector -->
+  <rect x="396" y="206" width="40" height="48" rx="8" fill="#C8F500"/>
+  <rect x="406" y="218" width="7" height="7" rx="1.5" fill="#07152F"/>
+  <rect x="419" y="218" width="7" height="7" rx="1.5" fill="#07152F"/>
+  <rect x="378" y="246" width="76" height="96" rx="20" fill="#07152F"/>
+
+  <!-- Fast Charge Badge -->
+  <circle cx="300" cy="390" r="30" fill="#C8F500"/>
+  <path d="M304 373L291 392H300L296 407L309 388H300L304 373Z" fill="#07152F"/>
+</svg>

@@ -32,26 +32,26 @@ export function HeroShowcase({ items }: HeroShowcaseProps) {
   };
 
   return (
-    <div className="flex h-full flex-col justify-between rounded-2xl bg-[#0F172A] p-4 text-white shadow-xl sm:p-5">
+    <div className="flex h-full flex-col justify-between rounded-2xl bg-[#07152F] p-4 text-white shadow-xl sm:p-5">
       {/* Studio Top Bar */}
       <div className="mb-3.5 flex items-center justify-between gap-2 px-1">
         <div className="flex items-center gap-2">
-          <span className="inline-flex h-2 w-2 rounded-full bg-emerald-400" />
-          <span className="text-xs font-semibold tracking-wide text-[#CBD5E1]">
+          <span className="inline-flex h-2 w-2 rounded-full bg-[#C8F500]" />
+          <span className="text-xs font-semibold tracking-wide text-[#F3F5F8]">
             Bestseller Spotlight · In Stock
           </span>
         </div>
-        <span className="font-mono text-xs font-semibold tabular-nums text-[#94A3B8]">
+        <span className="font-mono text-xs font-semibold tabular-nums text-[#C8F500]">
           0{activeIndex + 1} / 0{items.length}
         </span>
       </div>
 
       {/* Main White Studio Stage */}
-      <div className="rounded-xl bg-white p-4 text-[#0F172A] shadow-xs sm:p-5">
+      <div className="rounded-xl bg-white p-4 text-[#07152F] shadow-xs sm:p-5">
         <div className="grid grid-cols-1 items-center gap-4 sm:grid-cols-12">
           <Link
             href={`/product/${active.slug}`}
-            className="group flex h-44 items-center justify-center overflow-hidden rounded-xl bg-[#F8FAFC] p-4 sm:col-span-5 sm:h-48"
+            className="group flex h-44 items-center justify-center overflow-hidden rounded-xl bg-[#F3F5F8] p-4 sm:col-span-5 sm:h-48"
           >
             <img
               src={active.image}
@@ -61,31 +61,31 @@ export function HeroShowcase({ items }: HeroShowcaseProps) {
           </Link>
 
           <div className="flex min-w-0 flex-col sm:col-span-7">
-            <span className="inline-block w-fit rounded-full bg-[#EEF2FF] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#4338CA]">
+            <span className="inline-block w-fit rounded-full bg-[#07152F] px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#C8F500]">
               {active.category}
             </span>
 
             <Link href={`/product/${active.slug}`} className="mt-2 group">
-              <h2 className="line-clamp-2 font-heading text-base font-bold leading-snug text-[#0F172A] transition-colors group-hover:text-[#4F46E5] sm:text-lg">
+              <h2 className="line-clamp-2 font-heading text-base font-bold leading-snug text-[#07152F] transition-colors group-hover:text-[#202938] sm:text-lg">
                 {active.title}
               </h2>
             </Link>
 
             <div className="mt-2 flex items-center gap-2 text-xs">
-              <span className="inline-flex items-center gap-1 font-bold text-[#0F172A]">
-                <Star className="h-3.5 w-3.5 fill-[#4F46E5] text-[#4F46E5]" />
+              <span className="inline-flex items-center gap-1 font-bold text-[#07152F]">
+                <Star className="h-3.5 w-3.5 fill-[#07152F] text-[#07152F]" />
                 {active.rating.toFixed(1)}
               </span>
-              <span className="text-[#64748B]">
+              <span className="text-[#202938]/75">
                 ({active.reviewsCount} reviews)
               </span>
             </div>
 
             <div className="mt-3 flex items-baseline gap-2">
-              <span className="text-2xl font-extrabold tabular-nums text-[#0F172A]">
+              <span className="text-2xl font-extrabold tabular-nums text-[#07152F]">
                 ${active.price.toFixed(2)}
               </span>
-              <span className="text-xs font-medium text-[#64748B]">
+              <span className="text-xs font-medium text-[#202938]/75">
                 Free tracked US shipping
               </span>
             </div>
@@ -94,10 +94,10 @@ export function HeroShowcase({ items }: HeroShowcaseProps) {
               <button
                 type="button"
                 onClick={handleQuickAdd}
-                className={`inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2.5 text-xs font-semibold text-white shadow-xs transition-all sm:flex-none ${
+                className={`inline-flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2.5 text-xs font-bold shadow-xs transition-all sm:flex-none ${
                   isAdded
-                    ? "bg-emerald-600"
-                    : "bg-[#4F46E5] hover:bg-[#4338CA]"
+                    ? "bg-[#07152F] text-[#C8F500]"
+                    : "bg-[#C8F500] text-[#07152F] hover:bg-[#b8e200]"
                 }`}
               >
                 {isAdded ? (
@@ -115,7 +115,7 @@ export function HeroShowcase({ items }: HeroShowcaseProps) {
 
               <Link
                 href={`/product/${active.slug}`}
-                className="inline-flex items-center gap-1 rounded-full border border-[#CBD5E1] px-3.5 py-2.5 text-xs font-semibold text-[#0F172A] transition hover:border-[#4F46E5] hover:text-[#4F46E5]"
+                className="inline-flex items-center gap-1 rounded-full border border-[#202938]/25 px-3.5 py-2.5 text-xs font-semibold text-[#07152F] transition hover:border-[#07152F] hover:bg-[#F3F5F8]"
               >
                 <span>Details</span>
                 <ArrowRight className="h-3.5 w-3.5" />
@@ -137,8 +137,8 @@ export function HeroShowcase({ items }: HeroShowcaseProps) {
               aria-pressed={selected}
               className={`group flex flex-col items-center rounded-xl border p-2 text-left transition-all ${
                 selected
-                  ? "border-[#22D3EE] bg-[#1E293B] shadow-sm"
-                  : "border-[#1E293B] bg-[#1E293B]/45 hover:border-[#4F46E5]/70 hover:bg-[#1E293B]"
+                  ? "border-[#C8F500] bg-[#202938] shadow-sm"
+                  : "border-[#202938] bg-[#202938]/55 hover:border-[#C8F500]/55 hover:bg-[#202938]"
               }`}
             >
               <div className="flex h-14 w-full items-center justify-center overflow-hidden rounded-lg bg-white p-1.5">
@@ -148,10 +148,10 @@ export function HeroShowcase({ items }: HeroShowcaseProps) {
                   className="h-full w-full object-contain transition-transform duration-200 group-hover:scale-105"
                 />
               </div>
-              <p className="mt-1.5 w-full truncate text-[11px] font-medium text-[#E2E8F0]">
+              <p className="mt-1.5 w-full truncate text-[11px] font-medium text-[#F3F5F8]">
                 {item.title}
               </p>
-              <span className="mt-0.5 w-full text-[11px] font-bold tabular-nums text-[#22D3EE]">
+              <span className="mt-0.5 w-full text-[11px] font-bold tabular-nums text-[#C8F500]">
                 ${item.price.toFixed(2)}
               </span>
             </button>

@@ -43,10 +43,10 @@ function ShopContent() {
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       <Reveal immediate>
         <div className="mb-10 text-center">
-          <h1 className="font-heading text-3xl font-extrabold text-[#112D32] sm:text-4xl">
+          <h1 className="font-heading text-3xl font-extrabold text-[#0F172A] sm:text-4xl">
             The Shop
           </h1>
-          <p className="mx-auto mt-2 max-w-2xl text-sm text-[#6E6658] sm:text-base">
+          <p className="mx-auto mt-2 max-w-2xl text-sm text-[#64748B] sm:text-base">
             Explore our complete catalog of {products.length} curated tech
             accessories and everyday essentials.
           </p>
@@ -54,26 +54,26 @@ function ShopContent() {
       </Reveal>
 
       {/* Filter & Search Bar */}
-      <div className="mb-8 flex flex-col gap-4 rounded-2xl border border-[#88BDBC]/40 bg-white p-4 shadow-xs lg:flex-row lg:items-center lg:justify-between">
+      <div className="mb-8 flex flex-col gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs lg:flex-row lg:items-center lg:justify-between">
         <div className="relative flex-1">
-          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#6E6658]" />
+          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#64748B]" />
           <input
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search cables, screen protectors, watches..."
-            className="w-full rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] py-2.5 pl-10 pr-4 text-sm text-[#112D32] placeholder-[#6E6658] outline-none transition focus:border-[#254E58]"
+            className="w-full rounded-full border border-[#CBD5E1] bg-[#F8FAFC] py-2.5 pl-10 pr-4 text-sm text-[#0F172A] placeholder-[#64748B] outline-none transition focus:border-[#4F46E5] focus:bg-white"
           />
         </div>
 
         <div className="grid grid-cols-1 gap-3 sm:flex sm:flex-wrap sm:items-center">
           <div className="flex min-w-0 items-center gap-2">
-            <SlidersHorizontal className="h-4 w-4 shrink-0 text-[#254E58]" />
+            <SlidersHorizontal className="h-4 w-4 shrink-0 text-[#4F46E5]" />
             <select
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
               aria-label="Filter by category"
-              className="w-full min-w-0 rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-2 text-sm font-medium text-[#112D32] outline-none focus:border-[#254E58] sm:w-auto"
+              className="w-full min-w-0 rounded-full border border-[#CBD5E1] bg-[#F8FAFC] px-4 py-2 text-sm font-medium text-[#0F172A] outline-none focus:border-[#4F46E5] sm:w-auto"
             >
               <option value="all">All Categories ({products.length})</option>
               {allCategories.map((c) => (
@@ -92,7 +92,7 @@ function ShopContent() {
               )
             }
             aria-label="Sort products"
-            className="w-full min-w-0 rounded-full border border-[#88BDBC]/50 bg-[#FAFDFD] px-4 py-2 text-sm font-medium text-[#112D32] outline-none focus:border-[#254E58] sm:w-auto"
+            className="w-full min-w-0 rounded-full border border-[#CBD5E1] bg-[#F8FAFC] px-4 py-2 text-sm font-medium text-[#0F172A] outline-none focus:border-[#4F46E5] sm:w-auto"
           >
             <option value="default">Featured Order</option>
             <option value="price-asc">Price: Low to High</option>
@@ -103,14 +103,14 @@ function ShopContent() {
       </div>
 
       {/* Results Count */}
-      <p className="mb-5 text-xs font-medium text-[#6E6658]">
+      <p className="mb-5 text-xs font-medium text-[#64748B]">
         Showing {filtered.length} of {products.length} products
       </p>
 
       {/* Product Grid */}
       {filtered.length === 0 ? (
-        <div className="rounded-2xl border border-[#88BDBC]/35 bg-white p-12 text-center">
-          <p className="font-heading text-lg font-semibold text-[#112D32]">
+        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-12 text-center">
+          <p className="font-heading text-lg font-semibold text-[#0F172A]">
             No matching products found
           </p>
           <button
@@ -119,7 +119,7 @@ function ShopContent() {
               setQuery("");
               setSelectedCategory("all");
             }}
-            className="mt-4 rounded-full bg-[#254E58] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#112D32]"
+            className="mt-4 rounded-full bg-[#4F46E5] px-6 py-2.5 text-sm font-semibold text-white hover:bg-[#4338CA]"
           >
             Reset Filters
           </button>
@@ -148,7 +148,7 @@ export default function ShopPage() {
   return (
     <Suspense
       fallback={
-        <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-[#6E6658]">
+        <div className="mx-auto max-w-7xl px-4 py-16 text-center text-sm text-[#64748B]">
           Loading catalog...
         </div>
       }

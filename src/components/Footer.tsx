@@ -28,9 +28,9 @@ const trustItems = [
 
 export function Footer() {
   return (
-    <footer className="mt-auto overflow-x-clip border-t-4 border-[#254E58] bg-[#112D32] text-[#D7EBEB]">
+    <footer className="mt-auto overflow-x-clip border-t-4 border-[#4F46E5] bg-[#0F172A] text-[#CBD5E1]">
       {/* Trust Bar */}
-      <div className="border-b border-[#254E58]/70">
+      <div className="border-b border-[#1E293B]">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-4 py-8 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
           {trustItems.map((item, idx) => {
             const Icon = item.icon;
@@ -42,14 +42,14 @@ export function Footer() {
                 rootMargin="0px 0px -16px 0px"
               >
                 <div className="flex items-start gap-3.5">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#254E58]/70 text-[#88BDBC]">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#1E293B] text-[#22D3EE]">
                     <Icon className="h-5 w-5" />
                   </div>
                   <div>
                     <h3 className="font-heading text-sm font-semibold text-white">
                       {item.title}
                     </h3>
-                    <p className="mt-0.5 text-xs text-[#88BDBC]">
+                    <p className="mt-0.5 text-xs text-[#94A3B8]">
                       {item.subtitle}
                     </p>
                   </div>
@@ -67,7 +67,7 @@ export function Footer() {
             <span className="font-heading text-lg font-bold text-white">
               Brandora Ecommerce
             </span>
-            <p className="mt-3 text-sm leading-relaxed text-[#D7EBEB]/85">
+            <p className="mt-3 text-sm leading-relaxed text-[#94A3B8]">
               Curated tech &amp; everyday essentials engineered for reliability,
               backed by tracked shipping and responsive customer care.
             </p>
@@ -81,14 +81,14 @@ export function Footer() {
             </h4>
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>
-                <Link href="/shop" className="text-[#88BDBC] transition hover:text-white">
+                <Link href="/shop" className="text-[#CBD5E1] transition hover:text-[#22D3EE]">
                   All Products
                 </Link>
               </li>
               <li>
                 <Link
                   href="/shop?category=iphone-cables"
-                  className="text-[#88BDBC] transition hover:text-white"
+                  className="text-[#CBD5E1] transition hover:text-[#22D3EE]"
                 >
                   iPhone Cables
                 </Link>
@@ -96,7 +96,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/shop?category=screen-protectors"
-                  className="text-[#88BDBC] transition hover:text-white"
+                  className="text-[#CBD5E1] transition hover:text-[#22D3EE]"
                 >
                   Screen Protectors
                 </Link>
@@ -104,7 +104,7 @@ export function Footer() {
               <li>
                 <Link
                   href="/shop?category=usb-cables"
-                  className="text-[#88BDBC] transition hover:text-white"
+                  className="text-[#CBD5E1] transition hover:text-[#22D3EE]"
                 >
                   USB Cables
                 </Link>
@@ -120,17 +120,17 @@ export function Footer() {
             </h4>
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>
-                <Link href="/about" className="text-[#88BDBC] transition hover:text-white">
+                <Link href="/about" className="text-[#CBD5E1] transition hover:text-[#22D3EE]">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-[#88BDBC] transition hover:text-white">
+                <Link href="/contact" className="text-[#CBD5E1] transition hover:text-[#22D3EE]">
                   Contact Us
                 </Link>
               </li>
               <li>
-                <Link href="/checkout" className="text-[#88BDBC] transition hover:text-white">
+                <Link href="/checkout" className="text-[#CBD5E1] transition hover:text-[#22D3EE]">
                   Checkout
                 </Link>
               </li>
@@ -143,16 +143,16 @@ export function Footer() {
             <h4 className="font-heading text-xs font-bold uppercase tracking-wider text-white">
               Contact
             </h4>
-            <p className="mt-4 text-sm text-[#D7EBEB]/90">
+            <p className="mt-4 text-sm text-[#CBD5E1]">
               Address: San Francisco, CA
             </p>
             <a
               href="mailto:info@brandoraecommerce.com"
-              className="mt-2 inline-block break-all text-sm text-[#88BDBC] transition hover:text-white"
+              className="mt-2 inline-block break-all text-sm text-[#22D3EE] transition hover:text-white"
             >
               info@brandoraecommerce.com
             </a>
-            <p className="mt-2 text-xs text-[#D7EBEB]/75">
+            <p className="mt-2 text-xs text-[#94A3B8]">
               Mon – Fri, 9:00 AM – 6:00 PM EST
             </p>
           </div>
@@ -160,7 +160,7 @@ export function Footer() {
       </div>
 
       {/* Bottom Copyright */}
-      <div className="border-t border-[#254E58]/60 py-5 text-center text-xs text-[#88BDBC]">
+      <div className="border-t border-[#1E293B] py-5 text-center text-xs text-[#94A3B8]">
         2026 © BrandoraEcommerceLLC. All Rights Reserved.
       </div>
     </footer>

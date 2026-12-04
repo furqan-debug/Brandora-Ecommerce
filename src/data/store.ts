@@ -7,22 +7,22 @@ export const featuredCategories: CategoryCard[] = [
   {
     name: "iPhone Cables",
     slug: "iphone-cables",
-    image: "/images/brand/cat-iphone-cables.webp",
+    image: "/images/brand/cat-iphone-cables.jpg",
   },
   {
     name: "Screen Protectors",
     slug: "screen-protectors",
-    image: "/images/brand/cat-screen-protectors.webp",
+    image: "/images/brand/cat-screen-protectors.jpg",
   },
   {
     name: "USB Cables",
     slug: "usb-cables",
-    image: "/images/brand/cat-usb-cables.webp",
+    image: "/images/brand/cat-usb-cables.jpg",
   },
   {
     name: "Watches",
     slug: "watches",
-    image: "/images/brand/cat-watches.webp",
+    image: "/images/brand/cat-watches.svg",
   },
 ];
 

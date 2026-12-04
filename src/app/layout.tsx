@@ -35,7 +35,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${jakarta.variable} h-full`}>
-      <body className="flex min-h-full flex-col bg-[#FAFDFD] text-[#4F4A41]">
+      <body className="flex min-h-full flex-col bg-[#F8FAFC] text-[#334155]">
         <CartProvider>
           <ScrollProgress />
           <Navbar />

@@ -28,10 +28,10 @@ export default function ContactPage() {
               <MapPin className="h-6 w-6" />
             </div>
             <h2 className="mt-4 font-heading text-base font-bold text-[#112D32]">
-              Headquarters
+              Address
             </h2>
             <p className="mt-2 text-sm text-[#4F4A41]">
-              BrandoraEcommerceLLC · United States
+              San Francisco, CA
             </p>
           </div>
         </Reveal>
@@ -45,10 +45,10 @@ export default function ContactPage() {
               Email Support
             </h2>
             <a
-              href="mailto:contact@brandoraecommercellc.com"
+              href="mailto:info@brandoraecommerce.com"
               className="mt-2 max-w-full break-all text-sm font-medium text-[#254E58] hover:underline"
             >
-              contact@brandoraecommercellc.com
+              info@brandoraecommerce.com
             </a>
           </div>
         </Reveal>

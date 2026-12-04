@@ -144,13 +144,13 @@ export function Footer() {
               Contact
             </h4>
             <p className="mt-4 text-sm text-[#D7EBEB]/90">
-              BrandoraEcommerceLLC · United States
+              Address: San Francisco, CA
             </p>
             <a
-              href="mailto:contact@brandoraecommercellc.com"
+              href="mailto:info@brandoraecommerce.com"
               className="mt-2 inline-block break-all text-sm text-[#88BDBC] transition hover:text-white"
             >
-              contact@brandoraecommercellc.com
+              info@brandoraecommerce.com
             </a>
             <p className="mt-2 text-xs text-[#D7EBEB]/75">
               Mon – Fri, 9:00 AM – 6:00 PM EST

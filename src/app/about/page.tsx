@@ -78,7 +78,7 @@ export default function AboutPage() {
               </h3>
               <p className="mt-1.5 text-sm text-[#D7EBEB]/85">
                 Simple returns and dedicated customer care from
-                BrandoraEcommerceLLC.
+                Brandora Ecommerce.
               </p>
             </div>
           </div>

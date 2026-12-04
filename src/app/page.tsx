@@ -1,67 +1,135 @@
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, ShoppingBag, Star } from "lucide-react";
+import { ArrowRight, RotateCcw, ShieldCheck, ShoppingBag, Star, Truck } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
 import { ProductCard } from "@/components/ProductCard";
+import { HeroShowcase } from "@/components/HeroShowcase";
 import {
   customerReviews,
   featuredCategories,
+  getProductBySlug,
   products,
 } from "@/data/store";
 
+const heroSlugs = [
+  "high-power-usb-c-cable-61w-power-delivery",
+  "iphone-13-pro-max-privacy-screen-protector",
+  "usb-c-to-lightning-fast-charging-cable-1-2m-white",
+  "skmei-2008-simple-soft-tpu-band-quartz-women-watch-5bar-waterproof",
+];
+
 export default function HomePage() {
   const featuredProducts = products.slice(0, 12);
+  const heroShowcaseProducts = heroSlugs
+    .map((slug) => getProductBySlug(slug))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
+  const spotlightItems =
+    heroShowcaseProducts.length > 0
+      ? heroShowcaseProducts
+      : products.slice(0, 4);
 
   return (
     <div className="mx-auto max-w-7xl px-4 pb-20 pt-6 sm:px-6 lg:px-8">
       {/* 1. Hero Section */}
       <Reveal immediate>
-        <section className="relative overflow-hidden rounded-3xl border border-[#C7D2FE]/70 bg-gradient-to-br from-[#FFFFFF] via-[#F8FAFC] to-[#EEF2FF]">
-          <img
-            src="/images/brand/hero-banner.jpg"
-            alt="Brandora Ecommerce Smart Essentials"
-            className="animate-hero-zoom pointer-events-none absolute inset-0 hidden h-full w-full object-cover object-right opacity-95 lg:block"
-          />
-          <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-white/95 via-[#F8FAFC]/80 to-transparent lg:block" />
-          <div className="relative z-10 max-w-xl px-5 py-12 sm:px-12 sm:py-20 lg:py-24">
-            <span
-              style={{ animationDelay: "40ms" }}
-              className="animate-hero-rise inline-block rounded-full bg-[#EEF2FF] px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-[#4338CA]"
-            >
-              Curated Tech &amp; Lifestyle
-            </span>
-            <h1
-              style={{ animationDelay: "120ms" }}
-              className="animate-hero-rise mt-4 font-heading text-3xl font-extrabold leading-tight text-[#0F172A] sm:text-5xl"
-            >
-              Smart Essentials Built for Everyday Living
-            </h1>
-            <p
-              style={{ animationDelay: "200ms" }}
-              className="animate-hero-rise mt-4 text-sm leading-relaxed text-[#334155] sm:text-base"
-            >
-              Discover fast-charging cables, precision screen protection, watches,
-              and everyday gear—engineered for reliability and backed by tracked
-              shipping.
-            </p>
-            <div
-              style={{ animationDelay: "280ms" }}
-              className="animate-hero-rise mt-7 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center"
-            >
-              <Link
-                href="/shop"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-[#4F46E5] px-7 py-3.5 text-sm font-semibold text-white shadow-md shadow-[#4F46E5]/20 transition-all hover:-translate-y-0.5 hover:bg-[#4338CA]"
+        <section className="overflow-hidden rounded-3xl border border-[#E2E8F0] bg-white shadow-[0_20px_50px_rgba(15,23,42,0.06)]">
+          <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12 lg:gap-8">
+            {/* Left Editorial & Retail Proof Column */}
+            <div className="px-5 pt-8 pb-2 sm:px-10 sm:pt-12 lg:col-span-6 lg:py-14 lg:pr-0 lg:pl-12">
+              <div className="animate-hero-rise inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-1.5 text-xs font-semibold text-[#0F172A]">
+                <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                <span>In Stock · Tracked US Dispatch</span>
+              </div>
+
+              <h1
+                style={{ animationDelay: "90ms" }}
+                className="animate-hero-rise mt-5 font-heading text-3xl font-extrabold leading-[1.12] tracking-tight text-[#0F172A] sm:text-5xl"
               >
-                <ShoppingBag className="h-4 w-4" />
-                <span>Explore Essentials</span>
-              </Link>
-              <Link
-                href="/about"
-                className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#CBD5E1] bg-white/90 px-6 py-3.5 text-sm font-semibold text-[#0F172A] backdrop-blur-xs transition hover:border-[#4F46E5] hover:text-[#4F46E5]"
+                Everyday Tech &amp; Gear Built to Perform
+              </h1>
+
+              <p
+                style={{ animationDelay: "170ms" }}
+                className="animate-hero-rise mt-4 max-w-xl text-sm leading-relaxed text-[#334155] sm:text-base"
               >
-                <span>Our Story</span>
-                <ArrowRight className="h-4 w-4" />
-              </Link>
+                Shop tested 61W fast-charging cables, edge-to-edge privacy
+                tempered glass, everyday watches, and home essentials—ready for
+                same-day dispatch from San Francisco.
+              </p>
+
+              <div
+                style={{ animationDelay: "250ms" }}
+                className="animate-hero-rise mt-7 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center"
+              >
+                <Link
+                  href="/shop"
+                  className="inline-flex items-center justify-center gap-2 rounded-full bg-[#4F46E5] px-7 py-3.5 text-sm font-semibold text-white shadow-md shadow-[#4F46E5]/20 transition-all hover:-translate-y-0.5 hover:bg-[#4338CA]"
+                >
+                  <ShoppingBag className="h-4 w-4" />
+                  <span>Shop All {products.length} Essentials</span>
+                </Link>
+                <Link
+                  href="/#categories"
+                  className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#CBD5E1] bg-white px-6 py-3.5 text-sm font-semibold text-[#0F172A] transition hover:border-[#4F46E5] hover:text-[#4F46E5]"
+                >
+                  <span>Browse Categories</span>
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+
+              {/* Retail Trust Strip */}
+              <div
+                style={{ animationDelay: "320ms" }}
+                className="animate-hero-rise mt-8 grid grid-cols-1 gap-3 border-t border-[#E2E8F0] pt-6 sm:grid-cols-3 sm:gap-4"
+              >
+                <div className="flex items-center gap-2.5">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#EEF2FF] text-[#4F46E5]">
+                    <Star className="h-4 w-4 fill-current" />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-xs font-bold text-[#0F172A]">
+                      4.8★ Avg. Rating
+                    </p>
+                    <p className="truncate text-[11px] text-[#64748B]">
+                      5,000+ verified buyers
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2.5">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#EEF2FF] text-[#4F46E5]">
+                    <Truck className="h-4 w-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-xs font-bold text-[#0F172A]">
+                      Fast US Shipping
+                    </p>
+                    <p className="truncate text-[11px] text-[#64748B]">
+                      Tracked every step
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2.5">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#EEF2FF] text-[#4F46E5]">
+                    <RotateCcw className="h-4 w-4" />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-xs font-bold text-[#0F172A]">
+                      30-Day Returns
+                    </p>
+                    <p className="truncate text-[11px] text-[#64748B]">
+                      <ShieldCheck className="mr-0.5 inline h-3 w-3 text-[#4F46E5]" />
+                      Secure checkout
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Right Interactive Real-Product Studio Showcase */}
+            <div className="p-4 pt-2 sm:p-6 lg:col-span-6 lg:p-6">
+              <HeroShowcase items={spotlightItems} />
             </div>
           </div>
         </section>

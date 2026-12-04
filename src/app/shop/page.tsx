@@ -2,10 +2,14 @@
 
 import React, { Suspense, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { Search, SlidersHorizontal } from "lucide-react";
+import { ArrowUpDown, Search, SlidersHorizontal } from "lucide-react";
 import { allCategories, products } from "@/data/store";
 import { ProductCard } from "@/components/ProductCard";
 import { Reveal } from "@/components/Reveal";
+import {
+  SelectDropdown,
+  type DropdownOption,
+} from "@/components/SelectDropdown";
 
 function ShopContent() {
   const searchParams = useSearchParams();
@@ -16,6 +20,27 @@ function ShopContent() {
   const [sortBy, setSortBy] = useState<"default" | "price-asc" | "price-desc" | "name">(
     "default"
   );
+
+  const categoryOptions: DropdownOption<string>[] = useMemo(
+    () => [
+      { value: "all", label: "All Categories", badge: products.length },
+      ...allCategories.map((c) => ({
+        value: c.slug,
+        label: c.name,
+        badge: c.count,
+      })),
+    ],
+    []
+  );
+
+  const sortOptions: DropdownOption<
+    "default" | "price-asc" | "price-desc" | "name"
+  >[] = [
+    { value: "default", label: "Featured Order" },
+    { value: "price-asc", label: "Price: Low to High" },
+    { value: "price-desc", label: "Price: High to Low" },
+    { value: "name", label: "Name: A to Z" },
+  ];
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -54,7 +79,7 @@ function ShopContent() {
       </Reveal>
 
       {/* Filter & Search Bar */}
-      <div className="mb-8 flex flex-col gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs lg:flex-row lg:items-center lg:justify-between">
+      <div className="relative z-30 mb-8 flex flex-col gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs lg:flex-row lg:items-center lg:justify-between">
         <div className="relative flex-1">
           <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#64748B]" />
           <input
@@ -62,43 +87,28 @@ function ShopContent() {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search cables, screen protectors, watches..."
-            className="w-full rounded-full border border-[#CBD5E1] bg-[#F8FAFC] py-2.5 pl-10 pr-4 text-sm text-[#0F172A] placeholder-[#64748B] outline-none transition focus:border-[#4F46E5] focus:bg-white"
+            className="w-full rounded-full border border-[#CBD5E1] bg-[#F8FAFC] py-2.5 pl-10 pr-4 text-sm text-[#0F172A] placeholder-[#64748B] outline-none transition focus:border-[#4F46E5] focus:bg-white focus:ring-2 focus:ring-[#4F46E5]/15"
           />
         </div>
 
         <div className="grid grid-cols-1 gap-3 sm:flex sm:flex-wrap sm:items-center">
-          <div className="flex min-w-0 items-center gap-2">
-            <SlidersHorizontal className="h-4 w-4 shrink-0 text-[#4F46E5]" />
-            <select
-              value={selectedCategory}
-              onChange={(e) => setSelectedCategory(e.target.value)}
-              aria-label="Filter by category"
-              className="w-full min-w-0 rounded-full border border-[#CBD5E1] bg-[#F8FAFC] px-4 py-2 text-sm font-medium text-[#0F172A] outline-none focus:border-[#4F46E5] sm:w-auto"
-            >
-              <option value="all">All Categories ({products.length})</option>
-              {allCategories.map((c) => (
-                <option key={c.slug} value={c.slug}>
-                  {c.name} ({c.count})
-                </option>
-              ))}
-            </select>
-          </div>
+          <SelectDropdown
+            value={selectedCategory}
+            onChange={setSelectedCategory}
+            options={categoryOptions}
+            ariaLabel="Filter by category"
+            icon={<SlidersHorizontal className="h-4 w-4" />}
+            align="left"
+          />
 
-          <select
+          <SelectDropdown
             value={sortBy}
-            onChange={(e) =>
-              setSortBy(
-                e.target.value as "default" | "price-asc" | "price-desc" | "name"
-              )
-            }
-            aria-label="Sort products"
-            className="w-full min-w-0 rounded-full border border-[#CBD5E1] bg-[#F8FAFC] px-4 py-2 text-sm font-medium text-[#0F172A] outline-none focus:border-[#4F46E5] sm:w-auto"
-          >
-            <option value="default">Featured Order</option>
-            <option value="price-asc">Price: Low to High</option>
-            <option value="price-desc">Price: High to Low</option>
-            <option value="name">Name: A to Z</option>
-          </select>
+            onChange={setSortBy}
+            options={sortOptions}
+            ariaLabel="Sort products"
+            icon={<ArrowUpDown className="h-4 w-4" />}
+            align="right"
+          />
         </div>
       </div>
 

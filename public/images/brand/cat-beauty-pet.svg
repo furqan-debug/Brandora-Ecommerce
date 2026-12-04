@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3F5F8"/>
+  <circle cx="300" cy="300" r="196" fill="#07152F" fill-opacity="0.06"/>
+
+  <!-- Care Bottle -->
+  <rect x="172" y="220" width="138" height="202" rx="28" fill="#07152F"/>
+  <rect x="218" y="182" width="46" height="44" rx="8" fill="#202938"/>
+  <path d="M241 182V156H282" stroke="#07152F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="196" y="274" width="90" height="86" rx="14" fill="#FFFFFF"/>
+  <rect x="214" y="298" width="54" height="12" rx="6" fill="#C8F500"/>
+  <rect x="214" y="322" width="38" height="10" rx="5" fill="#202938" fill-opacity="0.35"/>
+
+  <!-- Paw / Pet Care Emblem -->
+  <circle cx="366" cy="348" r="54" fill="#C8F500"/>
+  <ellipse cx="366" cy="360" rx="22" ry="18" fill="#07152F"/>
+  <circle cx="344" cy="332" r="8" fill="#07152F"/>
+  <circle cx="366" cy="322" r="8" fill="#07152F"/>
+  <circle cx="388" cy="332" r="8" fill="#07152F"/>
+</svg>

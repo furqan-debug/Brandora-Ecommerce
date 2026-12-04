@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bgEveryday" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07152F"/>
+      <stop offset="65%" stop-color="#07152F"/>
+      <stop offset="100%" stop-color="#202938"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bgEveryday)"/>
+  <circle cx="760" cy="270" r="192" fill="#202938"/>
+  <circle cx="760" cy="270" r="142" stroke="#C8F500" stroke-opacity="0.32" stroke-width="3" stroke-dasharray="10 10"/>
+
+  <!-- Curated Basket / Gift Box Silhouette -->
+  <rect x="668" y="196" width="184" height="178" rx="26" fill="#FFFFFF"/>
+  <rect x="652" y="164" width="216" height="48" rx="14" fill="#C8F500"/>
+  <rect x="744" y="164" width="32" height="210" fill="#07152F" fill-opacity="0.14"/>
+  <!-- Ribbon Loops -->
+  <path d="M760 164C740 124 704 124 704 148C704 164 732 164 760 164Z" fill="#C8F500"/>
+  <path d="M760 164C780 124 816 124 816 148C816 164 788 164 760 164Z" fill="#C8F500"/>
+  <!-- Verified Seal -->
+  <circle cx="836" cy="346" r="34" fill="#C8F500"/>
+  <path d="M822 346L832 356L852 336" stroke="#07152F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

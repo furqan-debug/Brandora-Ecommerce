@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { Headphones, RotateCcw, ShieldCheck, Truck } from "lucide-react";
 import { Reveal } from "@/components/Reveal";
+import { BrandLogo } from "@/components/BrandLogo";
 
 const trustItems = [
   {
@@ -64,12 +65,12 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <Reveal variant="rise" delayMs={0} rootMargin="0px 0px -16px 0px">
           <div>
-            <span className="font-heading text-lg font-bold text-white">
-              Brandora Ecommerce
-            </span>
-            <p className="mt-3 text-sm leading-relaxed text-[#F3F5F8]/75">
-              Curated tech &amp; everyday essentials engineered for reliability,
-              backed by tracked shipping and responsive customer care.
+            <Link href="/" className="group inline-flex">
+              <BrandLogo variant="dark" size="sm" />
+            </Link>
+            <p className="mt-4 text-sm leading-relaxed text-[#F3F5F8]/75">
+              Curated home, lifestyle, and everyday essentials chosen for
+              quality, backed by tracked shipping and responsive customer care.
             </p>
           </div>
         </Reveal>
@@ -87,26 +88,26 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/shop?category=iphone-cables"
+                  href="/shop?category=home-and-kitchen"
                   className="text-[#F3F5F8]/85 transition hover:text-[#C8F500]"
                 >
-                  iPhone Cables
+                  Home &amp; Kitchen
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/shop?category=screen-protectors"
+                  href="/shop?category=beauty-pet-supplies"
                   className="text-[#F3F5F8]/85 transition hover:text-[#C8F500]"
                 >
-                  Screen Protectors
+                  Beauty &amp; Pet Supplies
                 </Link>
               </li>
               <li>
                 <Link
-                  href="/shop?category=usb-cables"
+                  href="/shop?category=toys-and-game"
                   className="text-[#F3F5F8]/85 transition hover:text-[#C8F500]"
                 >
-                  USB Cables
+                  Toys &amp; Games
                 </Link>
               </li>
             </ul>

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, ShoppingBag, X } from "lucide-react";
 import { useCart } from "@/context/CartContext";
+import { BrandLogo } from "@/components/BrandLogo";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -36,40 +37,10 @@ export function Navbar() {
           {/* Brand Logo */}
           <Link
             href="/"
-            className="group flex shrink-0 items-center gap-2.5"
+            className="group flex shrink-0 items-center"
             aria-label="Brandora Ecommerce Home"
           >
-            <svg
-              viewBox="0 0 40 40"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              className="h-8 w-8 shrink-0 sm:h-9 sm:w-9"
-              aria-hidden="true"
-            >
-              <path
-                d="M12 13V10.5C12 6.91 14.91 4 18.5 4H19.5C23.09 4 26 6.91 26 10.5V13"
-                stroke="#C8F500"
-                strokeWidth="3.2"
-                strokeLinecap="round"
-              />
-              <rect x="6" y="11.5" width="26" height="24.5" rx="7" fill="#07152F" />
-              <path
-                d="M14.5 17.5H20C21.93 17.5 23.2 18.55 23.2 20.15C23.2 21.3 22.45 22.15 21.35 22.45C22.7 22.75 23.6 23.75 23.6 25.15C23.6 26.95 22.15 28 20.1 28H14.5V17.5ZM17.15 21.6H19.55C20.4 21.6 20.9 21.15 20.9 20.45C20.9 19.75 20.4 19.35 19.55 19.35H17.15V21.6ZM17.15 26.15H19.8C20.75 26.15 21.3 25.65 21.3 24.9C21.3 24.15 20.75 23.65 19.8 23.65H17.15V26.15Z"
-                fill="white"
-              />
-              <path
-                d="M13 30.5C15.5 32.35 22.5 32.35 25 30.5"
-                stroke="#C8F500"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-              />
-              <circle cx="34.5" cy="8.5" r="2.6" fill="#C8F500" />
-              <circle cx="36.5" cy="14.5" r="1.6" fill="#202938" />
-            </svg>
-            <span className="font-heading text-base font-extrabold tracking-tight text-[#07152F] sm:text-xl">
-              Brandora{" "}
-              <span className="text-[#202938]">Ecommerce</span>
-            </span>
+            <BrandLogo variant="light" />
           </Link>
         </div>
 

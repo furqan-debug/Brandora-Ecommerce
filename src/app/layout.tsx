@@ -20,9 +20,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Brandora Ecommerce — Curated Tech & Everyday Essentials",
+  title: "Brandora Ecommerce — Everyday Home, Lifestyle & Daily Essentials",
   description:
-    "Discover fast-charging cables, precision screen protection, watches, and everyday gear—engineered for reliability and backed by tracked shipping.",
+    "Shop curated home & kitchenware, personal care, pet supplies, toys, fashion, and daily essentials—backed by tracked US shipping and 30-day returns.",
   icons: {
     icon: "/images/brand/icon.png",
   },

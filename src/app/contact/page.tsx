@@ -15,8 +15,8 @@ export default function ContactPage() {
             Contact Us
           </h1>
           <p className="mt-2 text-sm text-[#202938]/75 sm:text-base">
-            Have a question about an order, shipping, or product compatibility?
-            Reach out and our team will respond within one business day.
+            Have a question about an order, shipping, or any product in our
+            catalog? Reach out and our team will respond within one business day.
           </p>
         </div>
       </Reveal>

@@ -72,8 +72,8 @@ function ShopContent() {
             The Shop
           </h1>
           <p className="mx-auto mt-2 max-w-2xl text-sm text-[#202938]/75 sm:text-base">
-            Explore our complete catalog of {products.length} curated tech
-            accessories and everyday essentials.
+            Explore our complete catalog of {products.length} curated home,
+            lifestyle, and everyday essentials.
           </p>
         </div>
       </Reveal>
@@ -86,7 +86,7 @@ function ShopContent() {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search cables, screen protectors, watches..."
+            placeholder="Search home goods, skincare, pet care, toys..."
             className="w-full rounded-full border border-[#D5DBE3] bg-[#F3F5F8] py-2.5 pl-10 pr-4 text-sm text-[#07152F] placeholder-[#202938]/60 outline-none transition focus:border-[#07152F] focus:bg-white focus:ring-2 focus:ring-[#07152F]/10"
           />
         </div>

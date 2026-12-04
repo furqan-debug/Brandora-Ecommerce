@@ -12,9 +12,9 @@ import {
 } from "@/data/store";
 
 const heroSlugs = [
-  "high-power-usb-c-cable-61w-power-delivery",
-  "iphone-13-pro-max-privacy-screen-protector",
-  "usb-c-to-lightning-fast-charging-cable-1-2m-white",
+  "bodum-caffettiera-3-cup",
+  "cerave-hydrating-facial-cleanser",
+  "lego-10871-duplo-town-airport-building",
   "skmei-2008-simple-soft-tpu-band-quartz-women-watch-5bar-waterproof",
 ];
 
@@ -45,16 +45,16 @@ export default function HomePage() {
                 style={{ animationDelay: "90ms" }}
                 className="animate-hero-rise mt-5 font-heading text-3xl font-extrabold leading-[1.12] tracking-tight text-[#07152F] sm:text-5xl"
               >
-                Everyday Tech &amp; Gear Built to Perform
+                Quality Essentials for Every Part of Daily Life
               </h1>
 
               <p
                 style={{ animationDelay: "170ms" }}
                 className="animate-hero-rise mt-4 max-w-xl text-sm leading-relaxed text-[#202938] sm:text-base"
               >
-                Shop tested 61W fast-charging cables, edge-to-edge privacy
-                tempered glass, everyday watches, and home essentials—ready for
-                same-day dispatch from San Francisco.
+                Explore curated kitchenware, home living, personal care, family
+                favorites, and everyday essentials—in stock and shipped tracked
+                from San Francisco.
               </p>
 
               <div
@@ -144,7 +144,7 @@ export default function HomePage() {
                 Shop by Category
               </h2>
               <p className="mt-1 text-sm text-[#202938]/75">
-                Everyday accessories organized for quick discovery
+                Curated departments organized for effortless everyday shopping
               </p>
             </Reveal>
             <Reveal variant="line-grow" delayMs={150} durationMs={700}>
@@ -202,8 +202,8 @@ export default function HomePage() {
         <Reveal variant="clip-left" durationMs={850} delayMs={0} className="h-full">
           <div className="relative flex h-full min-h-[220px] items-center overflow-hidden rounded-2xl border border-[#E2E6ED] bg-[#F3F5F8] p-6 sm:min-h-[260px] sm:p-9">
             <img
-              src="/images/brand/banner1.svg"
-              alt="Tempered Glass Privacy Protection"
+              src="/images/brand/banner-home.svg"
+              alt="Home and Kitchen Essentials"
               className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#F3F5F8]/95 via-[#F3F5F8]/85 to-transparent sm:via-[#F3F5F8]/60" />
@@ -214,16 +214,16 @@ export default function HomePage() {
               className="relative z-10 max-w-[78%] sm:max-w-[60%]"
             >
               <span className="inline-block rounded-full bg-[#07152F] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[#C8F500] sm:text-[11px]">
-                Edge-to-Edge Privacy
+                Home &amp; Kitchen
               </span>
               <h3 className="mt-2 font-heading text-lg font-bold leading-snug text-[#07152F] sm:text-2xl">
-                Tempered Glass Privacy Screen Protection
+                Thoughtful Essentials for Kitchen &amp; Living
               </h3>
               <Link
-                href="/shop?category=screen-protectors"
+                href="/shop?category=home-and-kitchen"
                 className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-[#07152F] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#C8F500] hover:text-[#07152F] sm:mt-5"
               >
-                <span>Shop Protectors</span>
+                <span>Shop Home &amp; Kitchen</span>
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </Reveal>
@@ -233,8 +233,8 @@ export default function HomePage() {
         <Reveal variant="clip-right" durationMs={850} delayMs={110} className="h-full">
           <div className="relative flex h-full min-h-[220px] items-center overflow-hidden rounded-2xl border border-[#07152F] bg-[#07152F] p-6 sm:min-h-[260px] sm:p-9">
             <img
-              src="/images/brand/banner2.svg"
-              alt="High Speed Data Transmission"
+              src="/images/brand/banner-everyday.svg"
+              alt="Everyday Lifestyle Favorites"
               className="pointer-events-none absolute inset-0 h-full w-full object-cover object-right"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#07152F]/95 via-[#07152F]/85 to-transparent sm:via-[#07152F]/60" />
@@ -245,16 +245,16 @@ export default function HomePage() {
               className="relative z-10 max-w-[78%] sm:max-w-[60%]"
             >
               <span className="text-[11px] font-bold uppercase tracking-wider text-[#C8F500] sm:text-xs">
-                Ultra-Fast 480 Mbps Sync &amp; Charge
+                Daily Favorites
               </span>
               <h3 className="mt-1.5 font-heading text-lg font-bold leading-snug text-white sm:mt-2 sm:text-2xl">
-                High Speed Data Transmission Cables
+                Personal Care, Toys, Pets &amp; More
               </h3>
               <Link
-                href="/shop?category=usb-cables"
+                href="/shop"
                 className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-[#C8F500] px-5 py-2.5 text-xs font-bold text-[#07152F] transition hover:bg-[#b8e200] sm:mt-5"
               >
-                <span>Shop Now!</span>
+                <span>Explore Full Catalog</span>
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
             </Reveal>
@@ -271,7 +271,7 @@ export default function HomePage() {
                 Featured Essentials
               </h2>
               <p className="mt-1 text-sm text-[#202938]/75">
-                Top-rated tech accessories and everyday favorites
+                Customer favorites across home, wellness, family, and daily living
               </p>
             </Reveal>
             <Reveal variant="line-grow" delayMs={150} durationMs={700}>

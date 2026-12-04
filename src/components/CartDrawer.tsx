@@ -56,7 +56,8 @@ export function CartDrawer() {
                 Your cart is empty
               </p>
               <p className="mt-1 text-sm text-[#202938]/75">
-                Explore our curated tech &amp; everyday essentials to get started.
+                Explore our curated home, lifestyle, and everyday essentials to
+                get started.
               </p>
               <Link
                 href="/shop"

@@ -15,10 +15,10 @@ export default function AboutPage() {
             Smart Essentials Designed Around Everyday Reliability
           </h1>
           <p className="mt-5 text-base leading-relaxed text-[#202938]">
-            At Brandora Ecommerce, we believe great technology and everyday
-            accessories should feel effortless. Every cable, screen protector,
-            timepiece, and home essential in our catalog is vetted for real-world
-            durability and clean design.
+            At Brandora Ecommerce, we believe great everyday products should
+            feel effortless. Every home essential, kitchen staple, personal care
+            item, and family favorite in our catalog is vetted for real-world
+            quality and lasting value.
           </p>
         </div>
       </Reveal>
@@ -33,9 +33,9 @@ export default function AboutPage() {
               Our Mission
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#202938] sm:text-base">
-              To deliver dependable charging gear, device protection, and
-              lifestyle essentials at honest prices—paired with tracked shipping
-              and responsive human support.
+              To deliver dependable home goods, wellness staples, family
+              favorites, and everyday essentials at honest prices—paired with
+              tracked shipping and responsive human support.
             </p>
           </div>
         </Reveal>

@@ -5,24 +5,24 @@ export const products: Product[] = catalogData as Product[];
 
 export const featuredCategories: CategoryCard[] = [
   {
-    name: "iPhone Cables",
-    slug: "iphone-cables",
-    image: "/images/brand/cat-iphone-cables.svg",
+    name: "Home & Kitchen",
+    slug: "home-and-kitchen",
+    image: "/images/brand/cat-home-kitchen.svg",
   },
   {
-    name: "Screen Protectors",
-    slug: "screen-protectors",
-    image: "/images/brand/cat-screen-protectors.svg",
+    name: "Beauty & Pet",
+    slug: "beauty-pet-supplies",
+    image: "/images/brand/cat-beauty-pet.svg",
   },
   {
-    name: "USB Cables",
-    slug: "usb-cables",
-    image: "/images/brand/cat-usb-cables.svg",
+    name: "Toys & Games",
+    slug: "toys-and-game",
+    image: "/images/brand/cat-toys-games.svg",
   },
   {
-    name: "Watches",
-    slug: "watches",
-    image: "/images/brand/cat-watches.svg",
+    name: "Sports & Care",
+    slug: "sports-outdoors",
+    image: "/images/brand/cat-sports-outdoors.svg",
   },
 ];
 
@@ -49,7 +49,7 @@ export const customerReviews = [
     name: "Daniel R.",
     role: "Verified Buyer",
     quote:
-      "Fast delivery and the braided USB-C cables feel noticeably sturdier than standard replacements. Already ordered a second set for travel.",
+      "Ordered the Bodum French press and glass storage set—arrived fast, well-packed, and the build quality feels great for everyday kitchen use.",
     rating: 5,
   },
   {
@@ -57,7 +57,7 @@ export const customerReviews = [
     name: "Samantha K.",
     role: "Verified Buyer",
     quote:
-      "The privacy tempered glass aligned effortlessly with zero bubbles. Clean packaging and great value for everyday essentials.",
+      "Love having home goods, skincare, and pet essentials in one clean store. Everything showed up right on time and matched the photos.",
     rating: 5,
   },
   {
@@ -65,7 +65,7 @@ export const customerReviews = [
     name: "Marcus T.",
     role: "Verified Buyer",
     quote:
-      "Smooth checkout, tracked shipping, and responsive support when I had a compatibility question. Brandora is my go-to store now.",
+      "Smooth checkout, tracked shipping, and quick help from support when I had a question about my order. Brandora is my go-to store now.",
     rating: 5,
   },
 ];

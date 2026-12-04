@@ -195,7 +195,7 @@ export default function HomePage() {
       </section>
 
       {/* 4. Featured Essentials Grid */}
-      <section className="mt-16 sm:mt-20">
+      <section className="mt-14 sm:mt-16">
         <div className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <Reveal variant="blur-up" durationMs={750}>
@@ -237,7 +237,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. Customer Reviews */}
-      <Reveal variant="zoom-in" durationMs={750} className="mt-16 sm:mt-20">
+      <Reveal variant="zoom-in" durationMs={750} className="mt-14 sm:mt-16">
         <section className="rounded-3xl border border-[#88BDBC]/35 bg-[#F2F8F8] px-5 py-10 sm:px-10 sm:py-12">
           <Reveal variant="blur-up" delayMs={100}>
             <div className="mx-auto max-w-2xl text-center">

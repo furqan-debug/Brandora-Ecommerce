@@ -42,15 +42,15 @@ const variantClasses: Record<
   },
   "clip-up": {
     hidden: "opacity-0 translate-y-6 [clip-path:inset(0_0_100%_0)]",
-    visible: "opacity-100 translate-y-0 [clip-path:inset(-16px_-16px_-16px_-16px)]",
+    visible: "opacity-100 translate-y-0 [clip-path:inset(0_0_0%_0)]",
   },
   "clip-left": {
     hidden: "opacity-0 -translate-x-8 [clip-path:inset(0_100%_0_0)]",
-    visible: "opacity-100 translate-x-0 [clip-path:inset(-16px_-16px_-16px_-16px)]",
+    visible: "opacity-100 translate-x-0 [clip-path:inset(0_0%_0_0)]",
   },
   "clip-right": {
     hidden: "opacity-0 translate-x-8 [clip-path:inset(0_0_0_100%)]",
-    visible: "opacity-100 translate-x-0 [clip-path:inset(-16px_-16px_-16px_-16px)]",
+    visible: "opacity-100 translate-x-0 [clip-path:inset(0_0_0_0%)]",
   },
   "slide-left": {
     hidden: "opacity-0 -translate-x-14 scale-[0.97]",
@@ -99,8 +99,8 @@ export function Reveal({
   durationMs = 760,
   immediate = false,
   variant = "rise",
-  threshold = 0.06,
-  rootMargin = "0px 0px -64px 0px",
+  threshold = 0.01,
+  rootMargin = "0px 0px -40px 0px",
 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [visible, setVisible] = useState(immediate);
@@ -129,7 +129,6 @@ export function Reveal({
       };
     }
 
-    // Reveal items already scrolled past or already in the initial viewport after first paint
     const rect = el.getBoundingClientRect();
     if (rect.top < window.innerHeight * 0.95) {
       revealAfterPaint();
@@ -142,7 +141,10 @@ export function Reveal({
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          if (entry.isIntersecting || entry.boundingClientRect.bottom < 0) {
+          if (
+            entry.isIntersecting ||
+            entry.boundingClientRect.bottom < 0
+          ) {
             revealAfterPaint();
             observer.unobserve(el);
             break;
@@ -164,17 +166,18 @@ export function Reveal({
   const easing = preset.timing ?? "ease-[cubic-bezier(0.22,1,0.36,1)]";
 
   return (
-    <div
-      ref={ref}
-      style={{
-        transitionDelay: `${delayMs}ms`,
-        transitionDuration: `${durationMs}ms`,
-      }}
-      className={`transition-[opacity,transform,translate,scale,rotate,filter,clip-path] ${easing} will-change-[opacity,transform,translate,scale] ${
-        visible ? preset.visible : preset.hidden
-      } ${className}`}
-    >
-      {children}
+    <div ref={ref} className={className}>
+      <div
+        style={{
+          transitionDelay: `${delayMs}ms`,
+          transitionDuration: `${durationMs}ms`,
+        }}
+        className={`h-full transition-[opacity,transform,translate,scale,rotate,filter,clip-path] ${easing} will-change-[opacity,transform,translate,scale] ${
+          visible ? preset.visible : preset.hidden
+        }`}
+      >
+        {children}
+      </div>
     </div>
   );
 }
